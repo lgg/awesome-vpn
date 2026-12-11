@@ -319,6 +319,7 @@ Local circumvention tools here primarily try to defeat packet inspection and fil
 - **[Zapret2UI](https://github.com/Asterlike/zapret2UI)** [Experimental] — Independent Windows GUI for Zapret2 with strategy selection; verify bundled binaries and licensing before installing.
 - **[Flowseal Zapret preset](https://github.com/Flowseal/zapret-discord-youtube)** — Windows-oriented packaged presets for Discord/YouTube; **third-party**, not the original Zapret upstream.
 - **[youtubeUnblock](https://github.com/Waujito/youtubeUnblock)** [OSS] — YouTube-focused SNI/DPI bypass for Linux, OpenWrt and Entware using NFQUEUE or a kernel module; **not** a Windows/mobile client.
+- **[CachyDPI](https://github.com/abel0x/cachydpi)** [OSS] — Linux daemon that passes outgoing HTTP/HTTPS handshakes from all applications through nftables/NFQUEUE to split them, send fake packets and drop forged DPI resets; client-side only, with no remote exit or encryption, and ineffective against IP blocking or DPI that fully reassembles TCP streams.
 - **[Floweryguard](https://github.com/KarlMerkel/Floweryguard)** [OSS] — Windows DPI-bypass utility and tethering/TTL helper; verify strategies for your network.
 - **[DesyncDroyd](https://github.com/sigmabosshvh/DesyncDroyd)** — Android client incorporating zapret2 via Shizuku; review permissions and device compatibility.
 - **[ByeDPI Manager](https://github.com/romanvht/ByeDPIManager)** [OSS] — Windows GUI for ByeDPI and ProxiFyre-based traffic redirection.
