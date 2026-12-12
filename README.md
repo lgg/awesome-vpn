@@ -256,6 +256,7 @@ These are **different architectures**: some route traffic over community nodes, 
 - **[3x-ui Sub Router](https://github.com/lgg/3x-ui-sub-router)** — Subscription delivery and Xray routing/orchestration project.
 - **[sublink-worker](https://github.com/7Sageer/sublink-worker)** [OSS] — Cloudflare Worker for processing/converting subscriptions.
 - **[subconverter](https://github.com/MetaCubeX/subconverter)** [OSS] — Subscription-format conversion utility.
+- **[Nordic VPN Subscription Link Converter](https://nordic-devs.com/blog/en-subscription-link-converter/)** [Closed] — Browser-based inspector for pasted proxy links, with validation and compatible Xray, sing-box and Clash Meta exports.
 - **[serenity](https://github.com/SagerNet/serenity)** [OSS] — sing-box configuration generator; check maintenance/release status.
 
 Never post real subscription URLs, tokens, panel credentials or VPN private keys in a public issue.
