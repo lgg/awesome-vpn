@@ -140,6 +140,7 @@ Windows, macOS and Linux availability varies by release; verify the build for yo
 - **[Clash Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid)** [OSS] — Android rule-based tunneling client.
 - **[Mihomet](https://github.com/mihomet/mihomet)** [OSS] [Experimental] — Android 8+ client with patched mihomo, non-root VPN and optional root TProxy; converts supported Xray/Happ subscriptions to mihomo. **Entirely AI-generated code per upstream; no independent security audit.**
 - **[Waarp for Android](https://github.com/INNVoices/waarp)** [OSS] [Preview] — Android 10+ client with sing-box-lx-based libbox and per-app/domain routes; debug-signed APKs, optional untrusted public nodes. Prefer personal profiles.
+- **[Workbench VPN](https://github.com/DavidVoitenko/proxy-workbench/tree/main/native/android-vpn)** [OSS] [Experimental] — Android 10+ ARM64 client for your own Trojan/TLS servers on a packaged Mihomo core, with encrypted server-list import from Proxy Workbench Desktop, DNS pre-check, failover and per-app mode; no servers included.
 - **[Exclave](https://github.com/ExclaveNetwork/Exclave)** [OSS] — Android proxy client.
 - **[Hiddify](https://github.com/hiddify/hiddify-app)** [OSS] — Cross-platform client with sing-box-related protocols and subscriptions.
 - **[Karing](https://github.com/KaringX/karing)** [OSS] — Cross-platform routing/proxy utility.
