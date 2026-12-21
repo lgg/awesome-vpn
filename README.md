@@ -199,6 +199,7 @@ For private connectivity between your own devices and services; not interchangea
 - **[WireGuard tools](https://github.com/WireGuard/wireguard-tools)** [OSS] — WireGuard userspace tools (GitHub mirror).
 - **[Tailscale](https://github.com/tailscale/tailscale)** — WireGuard-based mesh connectivity.
 - **[Headscale](https://github.com/juanfont/headscale)** [OSS] [Self-hosted] — Self-hosted implementation of the Tailscale control server.
+- **[VPNSmith Headscale config generator](https://www.vpnsmith.com/en/tools/headscale-config-generator)** : browser form (no signup) that writes a config.yaml, docker-compose or .deb install steps and a reverse proxy block for a single-VPS Headscale setup. Operated by the PR author (VPNSmith is a VPN comparison site, so review it as such).
 - **[NetBird](https://github.com/netbirdio/netbird)** [OSS] — Identity-oriented secure mesh and access management.
 - **[ZeroTier](https://github.com/zerotier/ZeroTierOne)** — Virtual network overlay implementation.
 - **[Pangolin](https://github.com/fosrl/pangolin)** — WireGuard-based zero-trust network access and reverse proxy for self-hosted resources; a private-access platform, **not** an Internet anonymity VPN.
