@@ -66,6 +66,7 @@
 | **Clash Meta for Android** | mihomo | [Upstream](https://github.com/MetaCubeX/ClashMetaForAndroid) | OSS; Clash config family |
 | **Mihomet** | mihomo (patched core) | [Source](https://github.com/mihomet/mihomet) · [APK releases](https://github.com/mihomet/mihomet/releases) | GPL-3.0; Android 8+; GitHub APKs; optional root TProxy; selected Xray/Happ formats converted to mihomo. Entirely AI-generated code per upstream; no independent security audit. |
 | **Waarp (Android)** | libbox / sing-box-lx 1.14.4-lx.35-waarp.2 | [Source](https://github.com/INNVoices/waarp) · [1.0.0 preview APKs](https://github.com/INNVoices/waarp/releases/tag/preview-2026-11-22-r2) | GPL-3.0-or-later application code; Android 10+, ARM64/ARM32/x86_64; debug-signed separate package, not an upgrade for r5 or production signing identities. |
+| **Workbench VPN** | mihomo 1.19.35 (Trojan/TLS only) | [Source](https://github.com/DavidVoitenko/proxy-workbench/tree/main/native/android-vpn) · [Signed APK in v3.3.3](https://github.com/DavidVoitenko/proxy-workbench/releases/tag/v3.3.3) | GPL-3.0; Android 10+ ARM64 only; Russian-language UI; user-supplied servers only; tested on virtual Android 13, physical phones not yet verified |
 | **Clash Mi** | mihomo | [Upstream](https://github.com/KaringX/clashmi) | GPL-3.0; Flutter, Android & iOS among other systems |
 | **FlClash** | mihomo | [Upstream](https://github.com/chen08209/FlClash) | OSS; Android/TV distribution |
 | **FlClashX** | mihomo | [Upstream](https://github.com/pluralplay/FlClashX) | GPL-3.0; Remnawave-related fork, Android/TV |
