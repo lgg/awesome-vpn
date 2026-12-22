@@ -401,6 +401,7 @@ These projects are specific to Telegram transport. **Telegram MTProxy is not a g
 - **[XKeen Panel](https://github.com/Dearonski/xkeen-panel)** — Web UI for XKeen/Xray on Keenetic routers.
 - **[ShellCrash](https://github.com/juewuy/ShellCrash)** [OSS] — Run sing-box or mihomo from a shell, often on routers.
 - **[Tachyon](https://github.com/Dushnilin/tachyon)** [OSS] — OpenWrt sing-box / DPI-bypass / per-device routing management.
+- **[router-daemon](https://github.com/dushesmmm/router-daemon)** [OSS] — OpenWrt daemon for Russian ISP blocking (TSPU): re-tests and switches nfqws2 (Zapret2) strategies automatically, with a web panel, Telegram bot and optional per-site routing through the user's own VLESS Reality server; the DPI bypass itself gives no remote exit, tested upstream on Cudy WR3000S v1 only.
 - **[v2rayA](https://github.com/v2rayA/v2rayA)** — Web GUI with transparent proxy capabilities for supported hosts (also listed under Desktop clients).
 
 ## Routing rules and geodata
