@@ -43,6 +43,7 @@
 | **ShadowsocksX-NG** | Shadowsocks | [Upstream](https://github.com/shadowsocks/ShadowsocksX-NG) | GPL-3.0; macOS |
 | **Invisible Man XRay** | Xray | [Upstream](https://github.com/InvisibleManVPN/InvisibleMan-XRayClient) | MIT; Windows/WPF, slower release cycle |
 | **Shadowsocks Windows** | Shadowsocks | [Upstream](https://github.com/shadowsocks/shadowsocks-windows) | Legacy Windows C# app; historical reference |
+| **Nova VPN** | OpenVPN | [Upstream](https://github.com/saltbox-studio/nova-vpn) | GPL-2.0; Windows single-file C# app; connects to free public VPN Gate and VPNBook servers; needs OpenVPN installed |
 
 ## Android and Android TV
 
@@ -80,6 +81,7 @@
 | **Xray (SaeedDev94)** | Xray | [Upstream](https://github.com/SaeedDev94/Xray) | MIT; lightweight Android GUI |
 | **Outline** | Outline | [Upstream](https://github.com/OutlineFoundation/outline-apps) | OSS; compatible with Outline server, not arbitrary Xray |
 | **Amnezia VPN** | AmneziaWG, WireGuard, Xray integrations | [Upstream](https://github.com/amnezia-vpn/amnezia-client) | OSS; self-hosted VPN client/server ecosystem |
+| **Nova VPN for Android** | OpenVPN (ics-openvpn base) | [Upstream](https://github.com/saltbox-studio/nova-vpn) | GPL-2.0; free public VPN Gate and VPNBook servers; test-signed APK; needs Android 7.0+ |
 
 ## iOS, iPadOS, macOS, Apple TV
 

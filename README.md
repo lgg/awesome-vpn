@@ -123,6 +123,7 @@ Windows, macOS and Linux availability varies by release; verify the build for yo
 - **[Veil client](https://github.com/alibakhtiari/Veil)** [Experimental] — Desktop GUI for its MASQUE/WireGuard-based tunnel design; early-stage.
 - **[Happ Desktop](https://github.com/Happ-proxy/happ-desktop)** [Closed] — Official Windows/macOS/Linux release repository for the Xray-powered Happ utility.
 - **[Nekoray](https://github.com/MatsuriDayo/nekoray)** [Legacy] — Archived Qt client; use only for historical reference.
+- **[Nova VPN](https://github.com/saltbox-studio/nova-vpn)** [OSS] — OpenVPN front end for Windows with a one-button connect dial and a server picker for the free public VPN Gate and VPNBook servers.
 
 ## Android clients
 
@@ -158,6 +159,7 @@ Windows, macOS and Linux availability varies by release; verify the build for yo
 - **[v2whitelist](https://github.com/NullCoreDeveloper/v2whitelist)** [OSS] [Experimental] — Android Xray/V2Ray client exploring mobile-network allowlist environments; ISP results and reliability not guaranteed.
 - **[Qeli for Android](https://github.com/litvinovtd/qeli)** [Experimental] — Android client for the dedicated Qeli protocol, not an Xray configuration importer.
 - **[Outline Client](https://github.com/OutlineFoundation/outline-apps)** [OSS] — Outline client/manager ecosystem.
+- **[Nova VPN for Android](https://github.com/saltbox-studio/nova-vpn)** [OSS] — OpenVPN client (ics-openvpn base) that lists the free public VPN Gate and VPNBook servers with ping; test-signed APK releases on GitHub.
 
 **Root users:** See [Surfing](https://github.com/GitMetaio/Surfing) and [box4magisk](https://github.com/CHIZI-0618/box4magisk) under router/transparent-proxy tools; these are not ordinary rootless VPN apps.
 
