@@ -294,6 +294,7 @@ Never post real subscription URLs, tokens, panel credentials or VPN private keys
 - **[sing-box-yg](https://github.com/yonggekkk/sing-box-yg)** [OSS] — VPS setup scripts for sing-box and associated transports.
 - **[fscarmen/sing-box](https://github.com/fscarmen/sing-box)** [OSS] — Multi-protocol sing-box provisioning scripts.
 - **[frp](https://github.com/fatedier/frp)** [OSS] — Reverse proxy / NAT traversal for publishing a service behind NAT.
+- **[rstream Engine Community Edition](https://rstream.io/docs/tunnels/self-hosted)** [Closed] [Self-hosted] — Publish HTTP and TLS services under your own domain or connect authenticated clients to a named private service over an outbound tunnel.
 - **[GOST v3](https://github.com/go-gost/gost)** [OSS] — Multi-protocol proxy chaining, forwarding, reverse tunneling, TUN/TAP and DNS integration.
 - **[WINGS V VK TURN proxy](https://github.com/WINGS-N/vk-turn-proxy)** [OSS] — WINGS-maintained TURN proxy fork for its mobile/desktop client ecosystem; review transport limitations and upstream architecture.
 - **[wstunnel](https://github.com/erebe/wstunnel)** [OSS] — Tunnel TCP/UDP traffic over WebSocket or HTTP/2.
