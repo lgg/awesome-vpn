@@ -227,6 +227,7 @@ These are **different architectures**: some route traffic over community nodes, 
 
 - **[3x-ui](https://github.com/MHSanaei/3x-ui)** [OSS] [Self-hosted] — Xray web panel for users, inbounds, subscriptions and server management.
 - **[WireGuard Easy (wg-easy)](https://github.com/wg-easy/wg-easy)** [OSS] [Self-hosted] — WireGuard VPN with Docker-friendly web UI and client management.
+- **[wgrest](https://github.com/suquant/wgrest)** [OSS] [Self-hosted] — WireGuard web UI and REST API for a Linux server or OpenWrt router; its network process runs as root, the web process without rights, and an API token of kind `all` can change devices and networks.
 - **[swgPanel](https://github.com/SanityProtocol/swg-panel)** [OSS] [Self-hosted] — Web panel for WireGuard, AmneziaWG and related turn-proxy setups across nodes.
 - **[WINGS V Control Panel](https://github.com/WINGS-N/wingsv-panel)** [OSS] [Self-hosted] — WINGS V configuration and device control over a dedicated management channel.
 - **[WINGS 3x-ui fork](https://github.com/WINGS-N/3x-ui)** [OSS] [Self-hosted] — 3x-ui fork integrating VK TURN proxy alongside Xray inbounds.
