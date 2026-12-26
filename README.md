@@ -87,6 +87,7 @@ Windows, macOS and Linux availability varies by release; verify the build for yo
 - **[v2RayTun](https://github.com/LXST-CODE/v2RayTun)** [Closed] — Windows/macOS/Linux builds in a multi-platform Xray client distribution; download tracks differ by OS.
 - **[WINGS V DeX](https://github.com/WINGS-N/WINGSV_DeX)** [OSS] — Linux/Windows companion for WINGS V, supporting Xray and VK TURN transports.
 - **[SkipIt](https://github.com/getskipit/skipit)** [OSS] — Windows desktop client using Xray-core and sing-box; verify current OS builds and release maturity.
+- **[SVOI](https://github.com/1atex/svoi)** [OSS] — Windows client that keeps separate subscription variants for Xray, sing-box and Mihomo. [Release candidate builds](https://github.com/1atex/svoi/releases/tag/v0.7.1-rc.5) require a user-supplied profile.
 - **[Waarp](https://github.com/INNVoices/waarp)** [OSS] [Preview] — Windows 10/11 x64 client for per-process, service and domain routing through saved VPN/proxy profiles or direct paths; unsigned builds, no independent firewall kill switch. Optional public nodes are untrusted third parties, not a recommended VPN service.
 - **[KEQDIS (keqdroid)](https://github.com/Lemonochka/keqdroid)** [OSS] — Flutter-based Windows/Linux/Android proxy client with Xray/mihomo cores, subscriptions and per-app routing; verify exact OS package/core feature support.
 - **[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)** [OSS] — Desktop GUI based on mihomo.

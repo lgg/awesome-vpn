@@ -15,6 +15,7 @@
 | **Qeli desktop (beta)** | Dedicated Qeli protocol | [Upstream](https://github.com/litvinovtd/qeli) | **Experimental/pre-1.0**, Windows/macOS; full VPN, not an Xray GUI; see threat model |
 | **Veil desktop (experimental)** | MASQUE/WireGuard | [Upstream](https://github.com/alibakhtiari/Veil) | Early stage desktop GUI; check release signing and tested platforms |
 | **v2rayN** | Xray, sing-box, V2Fly | [Upstream](https://github.com/2dust/v2rayN) | OSS; multi-platform, signed releases; features vary with selected core |
+| **SVOI (Windows x64)** | Xray, sing-box, mihomo | [Source](https://github.com/1atex/svoi) · [Installer and portable ZIP](https://github.com/1atex/svoi/releases/tag/v0.7.1-rc.5) | MIT client, third-party cores separately licensed. Pre-release. Providers may supply different server lists per core. |
 | **v2RayTun** | Xray, AmneziaWG | [Upstream](https://github.com/LXST-CODE/v2RayTun) | Closed client; public releases/roadmap, separate platform tracks |
 | **INCY** | Xray | [Upstream](https://github.com/INCY-DEV/incy-platforms) | Closed client; Windows/macOS/Linux desktop builds **pre-alpha** as of Oct 2026 |
 | **OneXray** | Xray | [Upstream](https://github.com/YuanDevTeam/OneXray) | GPL-3.0; direct JSON, profiles and provider subscriptions; native installers vary |
