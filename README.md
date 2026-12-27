@@ -22,7 +22,7 @@
 
 This list covers **VPNs, application proxies, local DPI circumvention, encrypted DNS, mesh networking, and reverse tunnels**. These solve different problems: a local DPI-bypass tool **does not** inherently hide your public IP; a proxy client **does not** provide a server or subscription by itself. See the **[client directory by platform](CLIENTS.md)**, [Compatibility](COMPATIBILITY.md) and [Troubleshooting](TROUBLESHOOTING.md).
 
-**Legend:** `[OSS]` source available under an open-source license · `[Closed]` proprietary/closed-source client · `[Legacy]` archived or apparently dormant; verify before use · `[Self-hosted]` deploy on infrastructure you control. Activity and supported features can change; always check upstream releases and documentation.
+**Legend:** `[OSS]` source available under an open-source license · `[Closed]` proprietary/closed-source client · `[Source-available]` published code under non-open-source or nonstandard terms · `[Legacy]` archived or apparently dormant; verify before use · `[Self-hosted]` deploy on infrastructure you control. Activity and supported features can change; always check upstream releases and documentation.
 
 ## Contents
 
@@ -38,7 +38,7 @@ This list covers **VPNs, application proxies, local DPI circumvention, encrypted
   - [Decentralized and anonymity networks](#decentralized-and-anonymity-networks)
 - **Circumvention and network integration**
   - [DPI bypass and censorship circumvention](#dpi-bypass-and-censorship-circumvention)
-  - [Mobile Internet Allowlist Bypass (Russia)](#mobile-internet-allowlist-bypass-russia)
+  - [Allowlist Bypass](#allowlist-bypass)
   - [Transport wrappers and obfuscation](#transport-wrappers-and-obfuscation)
   - [Telegram connectivity and MTProto proxies](#telegram-connectivity-and-mtproto-proxies)
   - [DNS and DNS tunnels](#dns-and-dns-tunnels)
@@ -116,7 +116,7 @@ For application developers: libraries and protocol descriptions are not installa
 
 Windows, macOS and Linux availability varies by release; verify the build for your OS and CPU.
 
-For OpenFlux, Ghostlane, PWDTT and other service-carried tunnels, see [Mobile Internet Allowlist Bypass (Russia)](#mobile-internet-allowlist-bypass-russia) and the [desktop client directory](CLIENTS.md#windows-macos--linux-desktop).
+For OpenFlux, Ghostlane, PWDTT and other service-carried tunnels, see [Allowlist Bypass](#allowlist-bypass) and the [desktop client directory](CLIENTS.md#windows-macos--linux-desktop).
 
 ### Desktop multi-core and general proxy clients
 
@@ -186,7 +186,7 @@ For OpenFlux, Ghostlane, PWDTT and other service-carried tunnels, see [Mobile In
 
 **Android caveat:** A standard Android installation generally permits only one active `VpnService` tunnel. Running a proxy client and a separate DPI-bypass app simultaneously may require a supported in-app integration or non-VPN proxy mode. Do not assume every listed client can be combined.
 
-For video-call and document transports, see [Mobile Internet Allowlist Bypass (Russia)](#mobile-internet-allowlist-bypass-russia) and the [Android client directory](CLIENTS.md#android-and-android-tv).
+For video-call and document transports, see [Allowlist Bypass](#allowlist-bypass) and the [Android client directory](CLIENTS.md#android-and-android-tv).
 
 ### Android Xray and V2Ray clients
 
@@ -243,7 +243,7 @@ For video-call and document transports, see [Mobile Internet Allowlist Bypass (R
 
 **Note:** App Store listings, GitHub release assets and public source availability are three separate things. Never infer that a client is open source merely because it has a GitHub releases repository.
 
-For TURN, video-call and document tunnels and their separate distribution/signing requirements, see [Mobile Internet Allowlist Bypass (Russia)](#mobile-internet-allowlist-bypass-russia) and the [Apple client directory](CLIENTS.md#ios-ipados-macos-apple-tv).
+For TURN, video-call and document tunnels and their separate distribution/signing requirements, see [Allowlist Bypass](#allowlist-bypass) and the [Apple client directory](CLIENTS.md#ios-ipados-macos-apple-tv).
 
 ### Apple general and dedicated VPN clients
 
@@ -325,7 +325,7 @@ These are **different architectures**: some route traffic over community nodes, 
 
 Local circumvention tools here primarily try to defeat packet inspection and filtering. They do **not** automatically replace a remote VPN.
 
-For encrypted remote transports see [Transport wrappers and obfuscation](#transport-wrappers-and-obfuscation). For allowlist-only connectivity see [Mobile Internet Allowlist Bypass (Russia)](#mobile-internet-allowlist-bypass-russia).
+For encrypted remote transports see [Transport wrappers and obfuscation](#transport-wrappers-and-obfuscation). For allowlist-only connectivity see [Allowlist Bypass](#allowlist-bypass).
 
 ### Local DPI engines and desktop tools
 
@@ -343,6 +343,7 @@ For encrypted remote transports see [Transport wrappers and obfuscation](#transp
 
 ### Windows bundles, frontends and presets
 
+- **[GoodbyeDPI UI](https://github.com/Storik4pro/goodbyeDPI-UI)** [OSS] — Apache-2.0 Windows 10+ graphical frontend for GoodbyeDPI-related local filtering workarounds; not a separate VPN protocol.
 - **[Zapret Windows bundle](https://github.com/bol-van/zapret-win-bundle)** [OSS] — Upstream Windows binary bundle and blockcheck utilities; verify the included release generation.
 - **[Zapret2UI](https://github.com/Asterlike/zapret2UI)** [Experimental] — Independent Windows GUI for Zapret2 with strategy selection; verify bundled binaries and licensing before installing.
 - **[Flowseal Zapret preset](https://github.com/Flowseal/zapret-discord-youtube)** — Windows-oriented packaged presets for Discord/YouTube; **third-party**, not the original Zapret upstream.
@@ -350,6 +351,7 @@ For encrypted remote transports see [Transport wrappers and obfuscation](#transp
 
 ### Mobile local DPI integrations
 
+- **[RIPDPI](https://github.com/po4yka/RIPDPI)** [OSS] — AGPL-3.0 or commercial license; Android 8.1+ rootless connection controls, local traffic handling and filtering diagnostics; local mode is not a remote exit.
 - **[DesyncDroyd](https://github.com/sigmabosshvh/DesyncDroyd)** — Android client incorporating zapret2 via Shizuku; review permissions and device compatibility.
 - **[ByeByeDPI](https://github.com/romanvht/ByeByeDPI)** [OSS] — Android local DPI bypass with routed traffic; distinct from the older ByeDPIAndroid project.
 - **[ByeDPI Android](https://github.com/dovecoteescapee/ByeDPIAndroid)** [OSS] — Android integration; older upstream, check alternatives.
@@ -359,6 +361,7 @@ For encrypted remote transports see [Transport wrappers and obfuscation](#transp
 
 ### Remote censorship-circumvention systems
 
+- **[Unbounded](https://github.com/getlantern/unbounded)** [OSS] — GPL-3.0 browser-based volunteer P2P proxy engine (Lantern Action Mode); depends on reachable peers, signaling and trust model, not an arbitrary self-hosted VPN protocol.
 - **[Psiphon tunnel core](https://github.com/psiphon-labs/psiphon-tunnel-core)** [OSS] — Core of the Psiphon anti-censorship system.
 - **[Tor pluggable transports](https://support.torproject.org/tor-browser/circumvention/unblocking-tor/)** — Official overview of obfs4, Snowflake, meek and WebTunnel; distinct from generic VPN tunnels.
 
@@ -371,26 +374,33 @@ Strategies such as fragmentation, spoofed packets, TTL tricks and protocol camou
 
 For research and historical projects see [Research and curated discussions](#research-and-curated-discussions).
 
-## Mobile Internet Allowlist Bypass (Russia)
+<a id="mobile-internet-allowlist-bypass-russia"></a>
 
+## Allowlist Bypass
 
-Tools and research for selective mobile-network access (Russian "white lists", or allowlists), reviewed 2026-12-27 against public upstream documentation, licenses and available release channels. This is different from ordinary domain blocking or DPI desynchronization. Availability changes by operator, region, time, allowed service, protocol and network conditions; none of these projects is independently tested on Russian cellular networks by this catalog. A complete radio/data shutdown cannot be bypassed by a software tunnel. Most tools need an accessible carrier service and a compatible exit you control; third-party service terms, rate limits, credentials, signing and security also matter.
+Tools and research for networks where only selected destinations or services remain accessible, including selective mobile Internet restrictions. This is a global problem, not a Russia-only category: DNS tunnels, WebDAV and generic relay transports are country-independent technologies, whereas some implementations rely on particular regional services (e.g. VK, MAX or Yandex). Iran, Russia, China and other networks differ in what is reachable and how it is filtered; the technology's portability does not imply it works on every network. A complete data shutdown cannot be bypassed by a software tunnel. Most tools require a reachable carrier service or resolver and a compatible exit under your control. Third-party terms, rate limits, credentials, signing and security matter. Upstream documentation and release evidence reviewed 2026-12-27; no independent ISP or interoperability tests.
 
-Platform downloads: [CLIENTS.md](CLIENTS.md). Endpoint requirements and limitations: [COMPATIBILITY.md](COMPATIBILITY.md#mobile-allowlist-transport-compatibility).
+Platform downloads: [CLIENTS.md](CLIENTS.md). Endpoint requirements and limitations: [COMPATIBILITY.md](COMPATIBILITY.md#allowlist-transport-compatibility).
 
 ### Document and web-service transports
 
+- **[webdav-tunnel](https://github.com/spkprsnts/webdav-tunnel)** [OSS] [Self-hosted] — MIT Go TCP tunnel over WebDAV storage, with SOCKS5 client, matching polling server and optional payload encryption; needs accessible compatible storage; not specific to one country.
 - **[OpenFlux](https://github.com/p1neappleXpress/OpenFlux)** [OSS] [Self-hosted] — GPL-3.0 research tunnel with pluggable web-service transports (Yandex Docs, Volga, Board, MAX, Cups.online, Mail.ru Docs); a matching exit node is required. Official [desktop](https://github.com/OpenFluxTeam/OpenFluxDesktop/releases), [Android](https://github.com/OpenFluxTeam/OpenFluxAndroid/releases) builds (v3.15.1 observed December 3) and [iOS TestFlight](https://testflight.apple.com/join/BwnAcdus). Transport availability, account/session requirements and throughput vary; no universal bypass claim.
 
 ### WebRTC and video-call transports
 
+- **[Anazoa](https://github.com/anazoa/anazoa)** [OSS] [Experimental] — Apache-2.0 point-to-point IP tunnel over MAX WebRTC video calls; both peers must run compatible software; a research project, not a general VPN service.
 - **[Whitelist Bypass](https://github.com/kulikov0/whitelist-bypass)** [OSS] [Self-hosted] — MIT client/creator tunnel using WebRTC data or video channels over VK Calls, Yandex Telemost, WB Stream, DION, Bitrix24 or Blink, as documented upstream. [Releases](https://github.com/kulikov0/whitelist-bypass/releases) (v0.5.3 observed December 4) include desktop and Android clients, unsigned iOS proxy/VPN variants and headless tools; matching creator and joiner required.
 - **[olcOS](https://github.com/olcOS/olcos)** [OSS] [Self-hosted] — MIT Android/iPhone/iPad app using WebRTC calls, with separate direct Xray mode and a Linux exit server. Upstream documents APK and IPA sideloads, Android 8+ and iOS 17+; free Apple signing is proxy-only, not system VPN. Store and current release availability should be rechecked.
 - **[Ghostlane](https://github.com/ghostlane-project/ghostlane)** [OSS] — MIT cross-platform VPN client using a maintained [olcRTC fork](https://github.com/ghostlane-project/olcrtc) (Apache-2.0) plus direct proxy protocols. [Releases](https://github.com/ghostlane-project/ghostlane/releases) observed December 25 for desktop/Android and [iOS TestFlight](https://testflight.apple.com/join/sU7aTHQv); engine and client versions are paired, not interchangeable with archived olcRTC.
 - **[olcRTC](https://github.com/openlibrecommunity/olcrtc)** [Legacy] — Archived encrypted TCP-over-WebRTC research tunnel (historical WTFPL source in git history), formerly for Linux/macOS/Windows/Android bindings. Current upstream README names [Crossloom](https://github.com/crossloom/crossloom) (Unlicense, early modular proxy project) as successor; neither the archived code nor Crossloom is a verified current replacement. Ghostlane is a separate fork.
 
-### TURN relays (VK Calls and Yandex Telemost)
+### TURN relays and call-service transports
 
+- **[Turnable](https://github.com/TheAirBlow/Turnable)** [Source-available] [Self-hosted] — PolyForm Noncommercial 1.0.0 core carrying TCP/UDP via TURN, with multipath and configurable camouflage; SFU mode is planned, not confirmed in upstream core.
+- **[Free Turn Proxy](https://github.com/hackdiaz-dev/free-turn-proxy)** [Source-available] [Self-hosted] — TURN-based TCP/UDP tunnel with [Android companion](https://github.com/hackdiaz-dev/turn-proxy-android); custom Happy Bunny License, not an established open-source license; matching VPS and compatible call service required for relay mode.
+- **[qWDTT](https://github.com/SpaceNeuroX/proxy-turn-vk-android)** [OSS] [Self-hosted] — GPL-3.0 Android VPN over VK TURN with matching VPS; independently developed fork of archived WDTT, not an official successor.
+- **[CSQTT-Rebirth](https://github.com/Afteroid/csqttr)** [Source-available] [Experimental] — Noncommercial PolyForm-licensed Android client and Rust TURN/RTP server continuing archived CSQTT code; verify compatible server and licensing before reuse.
 - **[vk-turn-proxy](https://github.com/cacggghp/vk-turn-proxy)** [OSS] [Self-hosted] — GPL-3.0 client/server TURN relay implementation; CLI binaries and container packages are published upstream. A compatible endpoint and reachable relay are necessary.
 - **[Good TURN](https://github.com/FSnikers/vk-turn-proxy-docker)** [OSS] [Self-hosted] — GPL-3.0 community fork of vk-turn-proxy with Docker deployment and desktop scripts for carrying WireGuard/Hysteria through VK or Yandex TURN; not a standalone mobile VPN app. Check fork-specific builds, server matching and license notices before deployment.
 - **[AntiWhitelist](https://github.com/YakovSava/anti-whitelist-rus)** [OSS] [Experimental] — MIT Android 8+ app combining WireGuard with Good TURN-compatible VK/Telemost relays; upstream documents building from source and a matching VPS. Current official APK release not independently confirmed.
@@ -400,13 +410,22 @@ Platform downloads: [CLIENTS.md](CLIENTS.md). Endpoint requirements and limitati
 
 - **[WINGS V VK TURN proxy](https://github.com/WINGS-N/vk-turn-proxy)** [OSS] — WINGS-maintained TURN proxy fork for its mobile/desktop client ecosystem; review transport limitations and upstream architecture.
 
-Historical: [WDTT Android](https://github.com/amurcanov/proxy-turn-vk-android) is discontinued and its linked successor [csqtt](https://github.com/amurcanov/csqtt) is archived; not current recommendations.
+Historical (see qWDTT and CSQTT-Rebirth above for separately developed forks): [WDTT Android](https://github.com/amurcanov/proxy-turn-vk-android) is discontinued and its linked successor [csqtt](https://github.com/amurcanov/csqtt) is archived; not current recommendations.
+
+### Telegram call-based tunnels
+
+- **[TgCallTunnel](https://github.com/NekoPitar/TgCallTunnel)** [OSS] [Experimental] — GPL-3.0 Android 8+ VPN/SOCKS5 and Linux VPS tunnel using Telegram calling infrastructure and MTProto proxy connectivity; requires compatible server and account sessions. Review account/session security; not the same as a Telegram-only MTProxy or proof that Telegram remains reachable.
+
+### Multi-transport allowlist clients
+
+- **[WireTurn](https://github.com/spkprsnts/WireTurn)** [OSS] [Experimental] — GPL-3.0 Android 8+ wrapper for Turnable, olcRTC fork, WebDAV, Free Turn Proxy, qWDTT, OpenFlux and CSQTT; check per-engine licensing (some are noncommercial), routing mode and matching endpoints.
 
 ### DNS tunneling
 
-DNS tunnels depend on usable DNS forwarding or access to a suitable resolver and a compatible server; ordinary DoH/DoT, DNS filtering and changing resolvers are not equivalent to tunneling. See [DNS and DNS tunnels](#dns-and-dns-tunnels) for canonical entries.
+Country-independent DNS tunnels depend on usable DNS forwarding or access to a suitable resolver and a compatible server; ordinary DoH/DoT, DNS filtering and changing resolvers are not equivalent to tunneling. See [DNS payload tunnels](#dns-payload-tunnels) for protocol implementations and [DNS tunnel clients and server managers](#dns-tunnel-clients-and-server-managers) for applications and deployment tools.
 
-- [MasterDnsVPN](https://github.com/masterking32/MasterDnsVPN) (MIT; [releases](https://github.com/masterking32/MasterDnsVPN/releases)), [StormDNS](https://github.com/nullroute1970/StormDNS) (MIT per upstream), [Slipstream](https://github.com/EndPositive/slipstream) (Apache-2.0), [dnstt](https://www.bamsoftware.com/software/dnstt/) (original upstream), and [iodine](https://github.com/yarrick/iodine) — distinct client/server DNS tunnels, not mutually compatible.
+MasterDnsVPN, StormDNS, Slipstream, dnstt, iodine, VayDNS and Soar are distinct wire protocols; SlipNet and dnstc are multi-transport clients. See canonical entries below rather than assuming compatibility.
+
 - [V2Box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) — closed Apple client whose store notes mention MasterDNS and DNSTT; confirm actual versions and modes.
 
 ### Allowlist-oriented Xray clients and reverse/cloud relays
@@ -414,7 +433,11 @@ DNS tunnels depend on usable DNS forwarding or access to a suitable resolver and
 - [v2whitelist (ПроБел)](https://github.com/NullCoreDeveloper/v2whitelist) — GPL-3.0 Xray client, Android and desktop per upstream, [releases](https://github.com/NullCoreDeveloper/v2whitelist/releases); profile selection/failover is not itself a new carrier transport.
 - **[Russia-whitelist-bypass](https://github.com/trymyfear/Russia-whitelist-bypass)** [OSS] [Self-hosted] [Experimental] — MIT deployment scripts for a two-node Xray reverse-proxy topology, using VLESS/REALITY, Russian relay and external exit; Ubuntu server setup and existing compatible clients. Requires a genuinely reachable relay; a domestic cloud address or REALITY alone is not proof of allowlist access. Review privileged installation scripts.
 
-### Allowlists, measurements and research
+<a id="allowlists-measurements-and-research"></a>
+
+### Country-specific allowlist observations and research
+
+**Russia:** service-specific projects above are primarily relevant when those services actually remain reachable.
 
 - [Russia mobile Internet allowlist data](https://github.com/hxehex/russia-mobile-internet-whitelist) — MIT community dataset, not a tunnel; observations can become stale. See [routing rules and geodata](#routing-rules-and-geodata).
 - [net4people/bbs #650](https://github.com/net4people/bbs/issues/650) — community observations on restricted LTE access; not controlled tests or a guarantee.
@@ -426,6 +449,7 @@ These components alter or carry a separate protocol (or improve link resilience)
 
 ### Camouflage and pluggable transport adapters
 
+- **[paqet](https://github.com/hanselime/paqet)** [OSS] [Experimental] — MIT raw-TCP-packet proxy with KCP transport; Linux, macOS and Windows client/server binaries; packet capture privileges and matching endpoints required, not an allowlist guarantee.
 - **[Cloak](https://github.com/cbeuw/Cloak)** [OSS] — Pluggable transport for proxy traffic camouflage and probe resistance.
 - **[Shadowsocks v2ray-plugin](https://github.com/shadowsocks/v2ray-plugin)** [OSS] — SIP003 WebSocket/TLS transport plugin for Shadowsocks; requires server-side support.
 - **[WireGuard Obfuscator](https://github.com/ClusterM/wg-obfuscator)** [OSS] — Lightweight UDP wrapper for self-hosted WireGuard connections; **must be deployed at both ends and is not itself a VPN**.
@@ -437,7 +461,7 @@ These components alter or carry a separate protocol (or improve link resilience)
 
 ## Telegram connectivity and MTProto proxies
 
-For general VPN tunnels over VK/Telemost calls rather than Telegram-specific proxies, see [Mobile Internet Allowlist Bypass (Russia)](#mobile-internet-allowlist-bypass-russia).
+For general tunnels over Telegram calls, see [Telegram call-based tunnels](#telegram-call-based-tunnels); for other calling services see [Allowlist Bypass](#allowlist-bypass).
 
 These projects are specific to Telegram transport. **Telegram MTProxy is not a general-purpose VPN exit** and does not automatically route other apps.
 
@@ -458,17 +482,27 @@ These projects are specific to Telegram transport. **Telegram MTProxy is not a g
 
 ## DNS and DNS tunnels
 
-For selective mobile-network restrictions, see [DNS tunneling](#dns-tunneling) in the allowlist section.
+DNS tunnel technologies are independent of country or carrier. For selective allowlist restrictions, see [DNS tunneling](#dns-tunneling) in the allowlist section.
 
 For Android DNS filtering and firewall see [Android DNS firewall and local DPI tools](#android-dns-firewall-and-local-dpi-tools).
 
 ### DNS payload tunnels
 
+- **[VayDNS](https://github.com/net2share/vaydns)** [OSS] — CC0-1.0 userspace DNS tunnel derived from dnstt, with UDP/DoT/DoH resolver transports; default wire format differs from dnstt, with an explicit compatibility mode. Forwards TCP rather than providing a standalone VPN interface.
+- **[Soar](https://github.com/getlantern/soar)** [OSS] [Experimental] — Apache-2.0 pre-release multipath DNS transport from the Lantern team; distributes traffic across resolvers, without stable wire-compatibility guarantees.
 - **[iodine](https://github.com/yarrick/iodine)** [OSS] — DNS tunnel carrying IPv4 packets over DNS; client and server must use compatible versions, and DNS relaying rules may restrict it.
 - **[MasterDnsVPN](https://github.com/masterking32/MasterDnsVPN)** [OSS] — DNS tunneling VPN with resilience and resolver-balancing features; distinct from ordinary encrypted DNS.
 - **[StormDNS](https://github.com/nullroute1970/StormDNS)** [Experimental] — Client/server TCP-over-DNS tunnel with SOCKS interface; needs a remote endpoint, DNS delegation and encryption-key management, **not** DoH.
 - **[Slipstream](https://github.com/EndPositive/slipstream)** — DNS-based covert communication/tunnel implementation; actual throughput depends on resolvers and network policy.
 - **[dnstt](https://www.bamsoftware.com/software/dnstt/)** — DNS-based encrypted tunneling system; [GitHub community mirror](https://github.com/Mygod/dnstt) is not authoritative upstream.
+
+### DNS tunnel clients and server managers
+
+- **[SlipNet](https://github.com/anonvector/SlipNet)** [OSS] — AGPL-3.0 Android 7+ VPN and cross-platform Go CLI, supporting DNSTT, NoizDNS, VayDNS, Soar and Slipstream plus independent SSH/NaiveProxy/Tor modes; requires compatible endpoint. [Releases](https://github.com/anonvector/SlipNet/releases).
+- **[SlipGate](https://github.com/anonvector/slipgate)** [OSS] [Self-hosted] — AGPL-3.0 Linux manager for DNS tunnels (DNSTT, NoizDNS, Slipstream, VayDNS, Soar) and HTTPS proxies; uses systemd, needs appropriate privileges and domain configuration.
+- **[dnstc](https://github.com/net2share/dnstc)** [OSS] — MIT cross-platform CLI/TUI DNS tunnel client for Slipstream and DNSTT with supported SOCKS/SSH/Shadowsocks backends; backend combinations differ by protocol.
+- **[dnstm](https://github.com/net2share/dnstm)** [OSS] [Self-hosted] — MIT Linux DNS tunnel manager with integrated DNS routing for Slipstream, DNSTT and VayDNS; requires matching client and server-side DNS configuration.
+- **[WhiteDNS](https://github.com/WhiteDNS/WhiteDNS-Android)** [Source-available] — Proprietary Android DNS tunnel client with VPN and proxy modes; upstream prohibits modified distribution and rebranding. Prefer official APK/F-Droid repository; no Google Play release per upstream.
 
 ### Encrypted DNS forwarders and filtering resolvers
 
@@ -618,7 +652,7 @@ Continuous infrastructure monitoring is distinct from [one-off network diagnosti
 
 ## Deployment, forwarding and tunnels
 
-For protocol wrapping and link resilience see [Transport wrappers and obfuscation](#transport-wrappers-and-obfuscation). Service-carried transports specifically relevant to Russian allowlists are indexed [separately](#mobile-internet-allowlist-bypass-russia).
+For protocol wrapping and link resilience see [Transport wrappers and obfuscation](#transport-wrappers-and-obfuscation). Service-carried transports specifically relevant to Russian allowlists are indexed [separately](#allowlist-bypass).
 
 ### Server installation, provisioning and lifecycle automation
 
@@ -686,7 +720,7 @@ For data-only rule sets see [Routing rules and geodata](#routing-rules-and-geoda
 
 ## Routing rules and geodata
 
-For data and research related to Russian mobile-network restrictions, see [Allowlists, measurements and research](#allowlists-measurements-and-research).
+For data and research related to Russian mobile-network restrictions, see [Allowlists, measurements and research](#country-specific-allowlist-observations-and-research).
 
 ### Russia-specific routing and reachability datasets
 
@@ -716,6 +750,8 @@ Start with the [practical diagnostic checklist](TROUBLESHOOTING.md): distinguish
 
 ### Censorship detection and strategy testing
 
+- **[Network Checker](https://github.com/mirarr-app/network-checker)** [OSS] — GPL-3.0 multipurpose Android/Windows/Linux network diagnostic tools developed with Iran's network conditions in mind; measurement, not guaranteed bypass.
+- **[findns](https://github.com/SamNet-dev/findns)** [OSS] — MIT Linux/macOS/Windows diagnostic utility for checking DNS resolver suitability for DNS tunneling; use only authorized test endpoints; does not establish a VPN.
 - **[DPI Detector](https://github.com/Runnin4ik/dpi-detector)** [OSS] — Detect DNS, TCP/TLS, HTTP filtering and suspicious connection truncation; results are network-specific.
 - **[blockcheckw](https://github.com/rcd27/blockcheckw)** [OSS] — Parallel Zapret2 blockcheck strategy-search wrapper with real-content follow-up checks; its block-type classification remains a diagnostic heuristic.
 - **[DPI Checkers](https://github.com/hyperion-cs/dpi-checkers)** [OSS] — Web/browser-facing and low-level censorship testing tools.
