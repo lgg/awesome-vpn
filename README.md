@@ -88,6 +88,7 @@ Windows, macOS and Linux availability varies by release; verify the build for yo
 - **[v2RayTun](https://github.com/LXST-CODE/v2RayTun)** [Closed] — Windows/macOS/Linux builds in a multi-platform Xray client distribution; download tracks differ by OS.
 - **[WINGS V DeX](https://github.com/WINGS-N/WINGSV_DeX)** [OSS] — Linux/Windows companion for WINGS V, supporting Xray and VK TURN transports.
 - **[SkipIt](https://github.com/getskipit/skipit)** [OSS] — Windows desktop client using Xray-core and sing-box; verify current OS builds and release maturity.
+- **[SVOI](https://github.com/1atex/svoi)** [OSS] — Windows client that keeps separate subscription variants for Xray, sing-box and Mihomo. [Release candidate builds](https://github.com/1atex/svoi/releases/tag/v0.7.1-rc.5) require a user-supplied profile.
 - **[Waarp](https://github.com/INNVoices/waarp)** [OSS] [Preview] — Windows 10/11 x64 client for per-process, service and domain routing through saved VPN/proxy profiles or direct paths; unsigned builds, no independent firewall kill switch. Optional public nodes are untrusted third parties, not a recommended VPN service.
 - **[KEQDIS (keqdroid)](https://github.com/Lemonochka/keqdroid)** [OSS] — Flutter-based Windows/Linux/Android proxy client with Xray/mihomo cores, subscriptions and per-app routing; verify exact OS package/core feature support.
 - **[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)** [OSS] — Desktop GUI based on mihomo.
@@ -124,6 +125,7 @@ Windows, macOS and Linux availability varies by release; verify the build for yo
 - **[Veil client](https://github.com/alibakhtiari/Veil)** [Experimental] — Desktop GUI for its MASQUE/WireGuard-based tunnel design; early-stage.
 - **[Happ Desktop](https://github.com/Happ-proxy/happ-desktop)** [Closed] — Official Windows/macOS/Linux release repository for the Xray-powered Happ utility.
 - **[Nekoray](https://github.com/MatsuriDayo/nekoray)** [Legacy] — Archived Qt client; use only for historical reference.
+- **[Nova VPN](https://github.com/saltbox-studio/nova-vpn)** [OSS] — Windows OpenVPN client for public VPN Gate and VPNBook servers with server selection and latency testing.
 
 ## Android clients
 
@@ -159,6 +161,7 @@ Windows, macOS and Linux availability varies by release; verify the build for yo
 - **[v2whitelist](https://github.com/NullCoreDeveloper/v2whitelist)** [OSS] [Experimental] — Android Xray/V2Ray client exploring mobile-network allowlist environments; ISP results and reliability not guaranteed.
 - **[Qeli for Android](https://github.com/litvinovtd/qeli)** [Experimental] — Android client for the dedicated Qeli protocol, not an Xray configuration importer.
 - **[Outline Client](https://github.com/OutlineFoundation/outline-apps)** [OSS] — Outline client/manager ecosystem.
+- **[Nova VPN for Android](https://github.com/saltbox-studio/nova-vpn)** [OSS] — Android OpenVPN client based on ics-openvpn, with public VPN Gate and VPNBook server selection and latency testing; test-signed APK releases on GitHub.
 
 **Root users:** See [Surfing](https://github.com/GitMetaio/Surfing) and [box4magisk](https://github.com/CHIZI-0618/box4magisk) under router/transparent-proxy tools; these are not ordinary rootless VPN apps.
 
@@ -228,6 +231,7 @@ These are **different architectures**: some route traffic over community nodes, 
 
 - **[3x-ui](https://github.com/MHSanaei/3x-ui)** [OSS] [Self-hosted] — Xray web panel for users, inbounds, subscriptions and server management.
 - **[WireGuard Easy (wg-easy)](https://github.com/wg-easy/wg-easy)** [OSS] [Self-hosted] — WireGuard VPN with Docker-friendly web UI and client management.
+- **[wgrest](https://github.com/suquant/wgrest)** [OSS] [Self-hosted] — Self-hosted WireGuard management panel and REST API for Linux and OpenWrt with privilege separation and scoped API tokens.
 - **[swgPanel](https://github.com/SanityProtocol/swg-panel)** [OSS] [Self-hosted] — Web panel for WireGuard, AmneziaWG and related turn-proxy setups across nodes.
 - **[WINGS V Control Panel](https://github.com/WINGS-N/wingsv-panel)** [OSS] [Self-hosted] — WINGS V configuration and device control over a dedicated management channel.
 - **[WINGS 3x-ui fork](https://github.com/WINGS-N/3x-ui)** [OSS] [Self-hosted] — 3x-ui fork integrating VK TURN proxy alongside Xray inbounds.
@@ -402,6 +406,7 @@ These projects are specific to Telegram transport. **Telegram MTProxy is not a g
 - **[Re:Sputnik](https://github.com/1andrevich/re-sputnik)** [OSS] — Desktop wizard for deploying and managing a personal VPN router.
 - **[XKeen Panel](https://github.com/Dearonski/xkeen-panel)** — Web UI for XKeen/Xray on Keenetic routers.
 - **[ShellCrash](https://github.com/juewuy/ShellCrash)** [OSS] — Run sing-box or mihomo from a shell, often on routers.
+- **[Caspian-BYOC](https://github.com/Iman/caspian)** [OSS] [Self-hosted] — Wi-Fi hotspot gateway for Windows, macOS, Linux and Raspberry Pi that routes connected devices through user-supplied VPN and proxy configurations.
 - **[Tachyon](https://github.com/Dushnilin/tachyon)** [OSS] — OpenWrt sing-box / DPI-bypass / per-device routing management.
 - **[v2rayA](https://github.com/v2rayA/v2rayA)** — Web GUI with transparent proxy capabilities for supported hosts (also listed under Desktop clients).
 

@@ -16,6 +16,7 @@
 | **Veil desktop (experimental)** | MASQUE/WireGuard | [Upstream](https://github.com/alibakhtiari/Veil) | Early stage desktop GUI; check release signing and tested platforms |
 | **VPN Builder** | Personal VPN setup, profile switching, QR import | [Source](https://github.com/NikiTea/vpn-builder) · [Releases](https://github.com/NikiTea/vpn-builder/releases) | MIT app, Windows/macOS/Linux, Russian setup screens, unsigned macOS builds. Requires Cloudflare and Gcore accounts, provider permission and quotas |
 | **v2rayN** | Xray, sing-box, V2Fly | [Upstream](https://github.com/2dust/v2rayN) | OSS; multi-platform, signed releases; features vary with selected core |
+| **SVOI (Windows x64)** | Xray, sing-box, mihomo | [Source](https://github.com/1atex/svoi) · [Installer and portable ZIP](https://github.com/1atex/svoi/releases/tag/v0.7.1-rc.5) | MIT client, third-party cores separately licensed. Pre-release. Providers may supply different server lists per core. |
 | **V2pn** | Xray, sing-box, mihomo | [Upstream](https://github.com/Piwqust/V2pn) · [Releases](https://github.com/Piwqust/V2pn/releases) | GPL-3.0; based on v2rayN; Windows 10/11 and macOS 13.6+, x64 and ARM64; no paid code-signing certificate; macOS build is new and little tested on real machines per upstream |
 | **v2RayTun** | Xray, AmneziaWG | [Upstream](https://github.com/LXST-CODE/v2RayTun) | Closed client; public releases/roadmap, separate platform tracks |
 | **INCY** | Xray | [Upstream](https://github.com/INCY-DEV/incy-platforms) | Closed client; Windows/macOS/Linux desktop builds **pre-alpha** as of Oct 2026 |
@@ -45,6 +46,7 @@
 | **ShadowsocksX-NG** | Shadowsocks | [Upstream](https://github.com/shadowsocks/ShadowsocksX-NG) | GPL-3.0; macOS |
 | **Invisible Man XRay** | Xray | [Upstream](https://github.com/InvisibleManVPN/InvisibleMan-XRayClient) | MIT; Windows/WPF, slower release cycle |
 | **Shadowsocks Windows** | Shadowsocks | [Upstream](https://github.com/shadowsocks/shadowsocks-windows) | Legacy Windows C# app; historical reference |
+| **Nova VPN** | OpenVPN | [Upstream](https://github.com/saltbox-studio/nova-vpn) | GPL-2.0; Windows single-file C# app; connects to free public VPN Gate and VPNBook servers; needs OpenVPN installed |
 
 ## Android and Android TV
 
@@ -82,6 +84,7 @@
 | **Xray (SaeedDev94)** | Xray | [Upstream](https://github.com/SaeedDev94/Xray) | MIT; lightweight Android GUI |
 | **Outline** | Outline | [Upstream](https://github.com/OutlineFoundation/outline-apps) | OSS; compatible with Outline server, not arbitrary Xray |
 | **Amnezia VPN** | AmneziaWG, WireGuard, Xray integrations | [Upstream](https://github.com/amnezia-vpn/amnezia-client) | OSS; self-hosted VPN client/server ecosystem |
+| **Nova VPN for Android** | OpenVPN (ics-openvpn base) | [Upstream](https://github.com/saltbox-studio/nova-vpn) | GPL-2.0; free public VPN Gate and VPNBook servers; test-signed APK; needs Android 7.0+ |
 
 ## iOS, iPadOS, macOS, Apple TV
 
@@ -124,6 +127,7 @@
 | **PassWall2** | Proxy cores configurable | [Upstream](https://github.com/Openwrt-Passwall/openwrt-passwall2) | GPL-3.0; different deployment path from PassWall |
 | **HomeProxy** | sing-box | [Upstream](https://github.com/immortalwrt/homeproxy) | ImmortalWrt ARM64/AMD64 context per upstream |
 | **ShellCrash** | sing-box, mihomo | [Upstream](https://github.com/juewuy/ShellCrash) | Router/headless shell tool |
+| **Caspian-BYOC** | Xray, plus separate engines for other protocols | [Source and releases](https://github.com/Iman/caspian) | AGPL-3.0; Windows/macOS/Linux/Raspberry Pi hotspot gateway; needs administrator rights and a Wi-Fi adapter that can host a hotspot; only devices on the hotspot use the proxy; [connection methods](https://github.com/Iman/caspian#connection-methods) |
 | **fancyss** | V2Ray/Xray | [Upstream](https://github.com/hq450/fancyss) | ASUS/Merlin firmware-specific |
 | **luci-app-xray** | Xray | [Upstream](https://github.com/yichya/luci-app-xray) | MPL-2.0; OpenWrt LuCI integration |
 | **clash-for-linux** | mihomo | [Upstream](https://github.com/wnlen/clash-for-linux) | MIT; command-line Linux |
