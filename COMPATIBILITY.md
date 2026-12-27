@@ -59,7 +59,7 @@ This document is a **high-level discovery index**, not an automated interoperabi
 | [Satelite Proxy](https://github.com/zn0wii/satelite-proxy) | Desktop | Xray, sing-box, mihomo | Open source | Relatively new; validate specific imported subscriptions |
 | [Zephyr](https://github.com/Juwan-Hwang/Zephyr) | Desktop | mihomo | Open source | Relatively new |
 | [Bettbox](https://github.com/appshubcc/Bettbox) | Desktop, Android/TV (per upstream) | Network proxy toolbox | Open source | Exact core/protocol matrix unverified |
-| [Happ](https://happ.info/) | Windows, macOS, Linux, Android, iOS, TV (per vendor) | Xray | Proprietary | Public GitHub repositories distribute binaries, not necessarily full source |
+| [Happ Desktop](https://github.com/Happ-proxy/happ-desktop) / [Happ iOS](https://github.com/Happ-proxy/happ-ios) | Windows, macOS, Linux, Android, iOS, TV (per vendor) | Xray | Proprietary | Official platform-specific GitHub repositories document distributions; they do not necessarily publish full source |
 | [Streisand](https://apps.apple.com/us/app/streisand/id6450534064) | iOS, iPadOS and other Apple platforms per store | Proxy client | Proprietary | Availability varies by storefront |
 | [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) | Apple platforms per store | Multi-protocol proxy | Proprietary/paid | Exact protocol support depends on version |
 | [SwByeDPI](https://github.com/mIwr/SwByeDPI) | iOS | Local ByeDPI wrapper | Open source | Not a remote VPN service |

@@ -100,7 +100,7 @@
 | **V2Box** | Xray-family + multiple tunnels | [Upstream](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) | Closed; store listing includes MasterDNS and DNSTT; not all modes are a remote VPN |
 | **Shadowrocket** | Multi-protocol proxy | [Upstream](https://apps.apple.com/us/app/shadowrocket/id932747118) | Paid/closed; proprietary core and format |
 | **Streisand** | Xray | [Upstream](https://apps.apple.com/us/app/streisand/id6450534064) | Closed; storefront availability varies |
-| **Happ** | Xray | [Upstream](https://happ.info/) | Closed; official download site |
+| **Happ** | Xray | [Upstream](https://github.com/Happ-proxy/happ-ios) | Closed; official iOS repository (distribution information, not full source); [App Store](https://apps.apple.com/us/app/happ-proxy-utility/id6504287215) · [TestFlight](https://testflight.apple.com/join/XMls6Ckd) |
 | **Stash** | Rules/proxy engine | [Upstream](https://stash.ws/ios) | Paid/closed; policy rules, scripting |
 | **Loon** | Multi-protocol utility | [Upstream](https://apps.apple.com/us/app/loon/id1373567447) | Paid/closed; routing and scripting |
 | **Quantumult X** | Multi-protocol utility | [Upstream](https://apps.apple.com/us/app/quantumult-x/id1443988620) | Paid/closed; custom rules and scripting |
