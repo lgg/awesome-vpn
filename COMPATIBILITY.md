@@ -14,6 +14,7 @@ This document is a **high-level discovery index**, not an automated interoperabi
 | [KEQDIS](https://github.com/Lemonochka/keqdroid) | Windows x64, Linux, Android | Xray and mihomo (separate cores) | GPL-3.0; official GitHub APK/ZIP/Linux packages | Do not infer stock sing-box support, iOS builds, or every modern XHTTP option |
 | [SVOI](https://github.com/1atex/svoi) | Windows 10/11 x64 | Xray, sing-box, mihomo | [MIT client](https://github.com/1atex/svoi/blob/main/LICENSE) · [GitHub RC builds](https://github.com/1atex/svoi/releases/tag/v0.7.1-rc.5) | [Subscription variants](https://github.com/1atex/svoi/blob/main/README.md) depend on the provider. A working profile for one core does not establish support for the others. |
 | [TiredVPN](https://github.com/tiredvpn/tiredvpn) | Linux client/server, Android companion | Dedicated adaptive-tunnel implementation | AGPL-3.0 source and binaries | **Experimental security properties**, dedicated client; not a generic VLESS/Xray import client |
+| [RIPDPI](https://github.com/po4yka/RIPDPI) | Android 8.1+ | Local connection controls and filtering diagnostics | AGPL-3.0 or commercial | Rootless local mode is not a remote exit; verify VPN routing separately |
 | [NoDPI4Android](https://github.com/GVCoder09/NoDPI4Android) | Android | Local DPI workaround | GPL-3.0; upstream APK beta | Not a remote exit; generally conflicts with a separate Android VPNService; upstream warns that filtering methods vary |
 | [Veil](https://github.com/alibakhtiari/Veil) | Desktop, Android | MASQUE/WireGuard tunnel design | AGPL-3.0 | Experimental; check signed binaries and release readiness |
 | [VPN Builder](https://github.com/NikiTea/vpn-builder/blob/main/README.en.md) | Windows, macOS, Linux | sing-box HTTP/SOCKS proxy, optional TUN, subscription export | MIT app, [v1.4.2 builds](https://github.com/NikiTea/vpn-builder/releases/tag/v1.4.2) | Default proxy covers apps that use it. TUN routing depends on rules and exclusions. One local VPN active at a time; Unified VPN can pool profiles |
@@ -103,9 +104,11 @@ This document is a **high-level discovery index**, not an automated interoperabi
 | [MTProxy](https://github.com/TelegramMessenger/MTProxy), [Telemt](https://github.com/telemt/telemt), [mtg](https://github.com/9seconds/mtg) | Telegram-only transport | Cannot replace a whole-device VPN |
 | [iodine](https://github.com/yarrick/iodine) | Client/server DNS tunnel carrying IPv4 | Not encrypted DNS alone; both endpoints need compatible protocol versions |
 
-## Mobile allowlist transport compatibility
+<a id="mobile-allowlist-transport-compatibility"></a>
 
-See the dedicated [Mobile Internet Allowlist Bypass (Russia)](README.md#mobile-internet-allowlist-bypass-russia) catalog and [platform downloads](CLIENTS.md). Evidence reviewed 2026-12-27 is documentation/release evidence only, not a field test, security audit or interoperability certification. A reachable service or resolver is necessary; a complete data outage is not a filtering problem a tunnel can fix.
+## Allowlist transport compatibility
+
+See the dedicated [Allowlist Bypass](README.md#allowlist-bypass) catalog and [platform downloads](CLIENTS.md). Evidence reviewed 2026-12-27 is documentation/release evidence only, not a field test, security audit or interoperability certification. Applicable globally where a compatible carrier is reachable; Russian call-service implementations are service-specific, not universally portable. A reachable service or resolver is necessary; a complete data outage is not a filtering problem a tunnel can fix.
 
 | Project | Platforms / client mode | Carrier and endpoint | License / limitations |
 | --- | --- | --- | --- |
@@ -120,6 +123,19 @@ See the dedicated [Mobile Internet Allowlist Bypass (Russia)](README.md#mobile-i
 | [VK TURN proxy for iOS](https://github.com/anton48/vk-turn-proxy-ios) | iOS Network Extension, TestFlight/IPA | TURN relay, compatible server | GPL-3.0; paid developer signing requirements for VPN IPA |
 | [WINGS V](https://github.com/WINGS-N/WINGSV) / [DeX](https://github.com/WINGS-N/WINGSV_DeX) | Android / Windows/Linux | Xray, VK TURN with WireGuard-family transport | GPL-3.0 clients; root-dependent Android features and fork-specific setup |
 | [MasterDnsVPN](https://github.com/masterking32/MasterDnsVPN), [StormDNS](https://github.com/nullroute1970/StormDNS), [Slipstream](https://github.com/EndPositive/slipstream), [dnstt](https://www.bamsoftware.com/software/dnstt/), [iodine](https://github.com/yarrick/iodine) | Protocol-specific client/server; app support varies | DNS tunnel, usable DNS path, configured matching endpoint | Different wire formats; not DoH/DoT; resolver policies, packet sizes, latency and bandwidth limit operation |
+| [SlipNet](https://github.com/anonvector/SlipNet) / [SlipGate](https://github.com/anonvector/slipgate) | Android 7+, Go CLI / Linux server | DNSTT, NoizDNS, VayDNS, Soar, Slipstream; other independent transports | AGPL-3.0; match transport and backend, review DNS/server privileges |
+| [dnstc](https://github.com/net2share/dnstc) / [dnstm](https://github.com/net2share/dnstm) | Desktop CLI/TUI / Linux server | DNSTT and Slipstream; dnstm also VayDNS | MIT; server support does not imply support in dnstc; protocol-specific backends |
+| [VayDNS](https://github.com/net2share/vaydns) | Userspace TCP forwarder, client/server | DNS via UDP, DoH or DoT | CC0-1.0; dnstt compatibility mode explicit; no TUN or built-in proxy |
+| [Soar](https://github.com/getlantern/soar) | Client/server transport library | Multipath DNS | Apache-2.0; pre-release, wire compatibility may change |
+| [WhiteDNS](https://github.com/WhiteDNS/WhiteDNS-Android) | Android VPN/proxy | DNS tunneling | Proprietary source-available; redistribution restrictions; check versions |
+| [webdav-tunnel](https://github.com/spkprsnts/webdav-tunnel) | Go CLI, WireTurn Android | WebDAV storage and matching TCP/SOCKS5 endpoint | MIT; polling latency, storage access, optional encryption; not UDP |
+| [WireTurn](https://github.com/spkprsnts/WireTurn) | Android 8+ | Multiple WebRTC, WebDAV and service-specific engines | GPL-3.0 app; mixed engine licenses; each requires compatible backend |
+| [Turnable](https://github.com/TheAirBlow/Turnable) | Core and matching server | TCP/UDP via TURN | PolyForm Noncommercial; upstream SFU mode planned |
+| [Free Turn Proxy](https://github.com/hackdiaz-dev/free-turn-proxy) | Core, separate Android companion | TURN tunnel with compatible VPS | Custom Happy Bunny License; check each client license |
+| [qWDTT](https://github.com/SpaceNeuroX/proxy-turn-vk-android) | Android VPN | VK TURN to own VPS | GPL-3.0; independent fork of archived WDTT |
+| [CSQTT-Rebirth](https://github.com/Afteroid/csqttr) | Android, server | TURN/RTP | PolyForm Noncommercial; check client/server versions |
+| [TgCallTunnel](https://github.com/NekoPitar/TgCallTunnel) | Android 8+, Linux VPS | Telegram call transport; MTProto proxy connectivity | GPL-3.0; account/session security and reachability matter |
+| [Anazoa](https://github.com/anazoa/anazoa) | Two compatible peer endpoints | MAX WebRTC IP tunnel | Apache-2.0 research prototype; no independent field test |
 | [v2whitelist](https://github.com/NullCoreDeveloper/v2whitelist) | Android and desktop Xray client | Profile selection and failover, compatible upstream proxy | GPL-3.0; ordinary Xray transports are not automatically allowed |
 | [Russia-whitelist-bypass](https://github.com/trymyfear/Russia-whitelist-bypass) | Ubuntu relay/exit, existing compatible clients | Xray reverse proxy and VLESS/REALITY | MIT scripts; two reachable nodes; inspect privileged deployment; domestic IP alone does not establish access |
 
