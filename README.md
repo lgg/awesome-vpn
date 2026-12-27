@@ -42,6 +42,7 @@ This list covers **VPNs, application proxies, local DPI circumvention, encrypted
 - [Telegram connectivity and MTProto proxies](#telegram-connectivity-and-mtproto-proxies)
 - [DNS and DNS tunnels](#dns-and-dns-tunnels)
 - [Routers, OpenWrt and transparent proxying](#routers-openwrt-and-transparent-proxying)
+- [Ready-to-use configurations and modules](#ready-to-use-configurations-and-modules)
 - [Routing rules and geodata](#routing-rules-and-geodata)
 - [Diagnostics and measurements](#diagnostics-and-measurements)
 - [Documentation and configuration examples](#documentation-and-configuration-examples)
@@ -410,6 +411,12 @@ These projects are specific to Telegram transport. **Telegram MTProxy is not a g
 - **[router-daemon](https://github.com/dushesmmm/router-daemon)** [OSS] — OpenWrt daemon for bypassing Russian ISP blocking (TSPU): automatic nfqws2 (Zapret2) strategy testing and switching, web UI, Telegram bot and optional per-site routing via a user-supplied VLESS REALITY server. Local DPI bypass provides no remote exit; tested only on Cudy WR3000S v1.
 - **[v2rayA](https://github.com/v2rayA/v2rayA)** — Web GUI with transparent proxy capabilities for supported hosts (also listed under Desktop clients).
 
+## Ready-to-use configurations and modules
+
+- **[Shadowrocket Configuration File](https://github.com/misha-tgshv/shadowrocket-configuration-file)** — Ready-to-use Shadowrocket configurations, routing rules, domain lists and modules tailored to users in Russia.
+- **[ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)** — Routing rules, scripts and policy assets for multiple proxy clients.
+- **[Loyalsoldier Clash rules](https://github.com/Loyalsoldier/clash-rules)** — Rules for older Clash Premium variants; check compatibility with modern mihomo.
+
 ## Routing rules and geodata
 
 - **[Russia mobile Internet allowlist data](https://github.com/hxehex/russia-mobile-internet-whitelist)** — Community-observed domains/IPs accessible during some mobile-network restrictions; data varies by ISP/time and is **not** a guaranteed bypass.
@@ -422,8 +429,6 @@ These projects are specific to Telegram transport. **Telegram MTProxy is not a g
 - **[meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)** — Mihomo routing data.
 - **[domain-list-community](https://github.com/v2fly/domain-list-community)** — Community-maintained domain lists for V2Ray geosite.
 - **[v2fly GeoIP](https://github.com/v2fly/geoip)** — GeoIP database generation.
-- **[ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)** — Routing rules, scripts and policy assets for multiple proxy clients.
-- **[Loyalsoldier Clash rules](https://github.com/Loyalsoldier/clash-rules)** — Rules for older Clash Premium variants; check compatibility with modern mihomo.
 
 Rule formats are **not automatically interchangeable**: `geoip.dat`, `geosite.dat`, `.srs`, `.mrs`, `.mmdb`, YAML rules and subscription formats differ. Use the format supported by the specific core and release.
 
