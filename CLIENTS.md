@@ -6,7 +6,7 @@
 
 **Read this before choosing:** These tools do not automatically provide a VPN server or subscription. An Xray client may not fully implement every protocol/transport exposed by Xray-core; **REALITY, XHTTP, TLS, DNS, IPv6, TUN and subscriptions** require independent per-version verification. `[Closed]` means the application source is not published, even if its underlying networking core is open source. Source code in a repository alone is **not** evidence of a security audit.
 
-**Mobile-network allowlists:** [Mobile Internet Allowlist Bypass (Russia)](README.md#mobile-internet-allowlist-bypass-russia) · [transport compatibility](COMPATIBILITY.md#mobile-allowlist-transport-compatibility). These are not verified ISP recommendations.
+**Network allowlists (country-independent):** [Allowlist Bypass](README.md#allowlist-bypass) · [transport compatibility](COMPATIBILITY.md#allowlist-transport-compatibility). These are not verified ISP recommendations.
 
 **Quick navigation:** [Desktop](#windows-macos--linux-desktop) · [Android](#android-and-android-tv) · [Apple](#ios-ipados-macos-apple-tv) · [Routers/root](#routers-headless-linux-and-rooted-android) · [Install, updates, safety](#downloads-updates-and-trust)
 
@@ -50,6 +50,8 @@
 | **ClashBar** | mihomo | [Upstream](https://github.com/Sitoi/ClashBar) | GPL-3.0; native macOS menu bar |
 | **V2rayU** | V2Ray/Xray family | [Upstream](https://github.com/yanue/V2rayU) | macOS; subscriptions/share links |
 | **V2RayXS** | Xray | [Upstream](https://github.com/tzmax/V2RayXS) | GPL-3.0; macOS |
+| **dnstc** | Slipstream, DNSTT | [Upstream](https://github.com/net2share/dnstc) | MIT; cross-platform CLI/TUI; matching server/backend |
+| **SlipNet CLI** | Multiple DNS transports | [Upstream](https://github.com/anonvector/SlipNet) | AGPL-3.0; cross-platform Go CLI; matching server |
 | **Happ Desktop** | Xray | [Upstream](https://github.com/Happ-proxy/happ-desktop) | Closed; release repository only |
 | **ShadowsocksX-NG** | Shadowsocks | [Upstream](https://github.com/shadowsocks/ShadowsocksX-NG) | GPL-3.0; macOS |
 | **Invisible Man XRay** | Xray | [Upstream](https://github.com/InvisibleManVPN/InvisibleMan-XRayClient) | MIT; Windows/WPF, slower release cycle |
@@ -64,6 +66,14 @@
 | **Whitelist Bypass** | WebRTC data/video | [Official APK releases](https://github.com/kulikov0/whitelist-bypass/releases) | MIT; matching creator; VpnService |
 | **olcOS** | WebRTC, direct Xray | [Upstream APK instructions](https://github.com/olcOS/olcos) | MIT; Android 8+ (64-bit); self-hosted exit; recheck current distribution |
 | **Ghostlane** | olcRTC fork, direct protocols | [Official APK releases](https://github.com/ghostlane-project/ghostlane/releases) | MIT; matching engine/server; not original archived olcRTC |
+| **SlipNet** | DNSTT, NoizDNS, VayDNS, Soar, Slipstream; other proxy modes | [Upstream](https://github.com/anonvector/SlipNet/releases) | AGPL-3.0; Android 7+; matching server and transport |
+| **WhiteDNS** | DNS tunneling | [Upstream](https://github.com/WhiteDNS/WhiteDNS-Android/releases) | Source-available proprietary; VPN/proxy modes; official APK only |
+| **WireTurn** | WebRTC/TURN, WebDAV, OpenFlux and other engines | [Upstream](https://github.com/spkprsnts/WireTurn) | GPL-3.0 app, mixed engine licenses; Android 8+; matching server |
+| **qWDTT** | VK TURN | [Upstream](https://github.com/SpaceNeuroX/proxy-turn-vk-android/releases) | GPL-3.0; Android VPN; separate fork of archived WDTT |
+| **CSQTT-Rebirth** | TURN/RTP | [Upstream](https://github.com/Afteroid/csqttr) | PolyForm Noncommercial; Android and matching server |
+| **TgCallTunnel** | Telegram call transport | [Upstream](https://github.com/NekoPitar/TgCallTunnel/releases) | GPL-3.0; Android 8+ VPN/SOCKS5; Linux VPS and account sessions |
+| **RIPDPI** | Local traffic controls and DPI diagnostics | [Upstream](https://github.com/po4yka/RIPDPI/releases) | AGPL-3.0 or commercial; Android 8.1+; local mode is not remote exit |
+| **Free Turn Proxy Android** | TURN relay | [Upstream](https://github.com/hackdiaz-dev/turn-proxy-android/releases) | Android 7+ ARM; check client license separately; matching VPS |
 | **AntiWhitelist** | WireGuard over VK/Telemost TURN | [Source and build documentation](https://github.com/YakovSava/anti-whitelist-rus) | MIT; Android 8+; Good TURN and WireGuard server; no verified APK release |
 | **v2whitelist** | Xray/V2Ray | [Upstream](https://github.com/NullCoreDeveloper/v2whitelist) | GPL-3.0; Android client for experimental mobile-network allowlist scenarios; no guaranteed ISP support |
 | **Qeli Android (beta)** | Dedicated Qeli protocol | [Upstream](https://github.com/litvinovtd/qeli) | Experimental; incompatible with VLESS/Reality subscription import |
