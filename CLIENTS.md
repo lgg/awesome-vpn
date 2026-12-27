@@ -6,12 +6,20 @@
 
 **Read this before choosing:** These tools do not automatically provide a VPN server or subscription. An Xray client may not fully implement every protocol/transport exposed by Xray-core; **REALITY, XHTTP, TLS, DNS, IPv6, TUN and subscriptions** require independent per-version verification. `[Closed]` means the application source is not published, even if its underlying networking core is open source. Source code in a repository alone is **not** evidence of a security audit.
 
+**Mobile-network allowlists:** [Mobile Internet Allowlist Bypass (Russia)](README.md#mobile-internet-allowlist-bypass-russia) · [transport compatibility](COMPATIBILITY.md#mobile-allowlist-transport-compatibility). These are not verified ISP recommendations.
+
 **Quick navigation:** [Desktop](#windows-macos--linux-desktop) · [Android](#android-and-android-tv) · [Apple](#ios-ipados-macos-apple-tv) · [Routers/root](#routers-headless-linux-and-rooted-android) · [Install, updates, safety](#downloads-updates-and-trust)
 
 ## Windows, macOS & Linux (desktop)
 
 | Client | Engine / family | Official project or distribution | Status / limitations |
 | --- | --- | --- | --- |
+| **OpenFlux Desktop** | Web-service/document transports | [Official desktop source](https://github.com/OpenFluxTeam/OpenFluxDesktop) · [Releases](https://github.com/OpenFluxTeam/OpenFluxDesktop/releases) | Windows/macOS/Linux; matching OpenFlux exit; system tunnel or local proxy |
+| **Whitelist Bypass** | WebRTC data/video | [Official releases](https://github.com/kulikov0/whitelist-bypass/releases) | MIT; Windows/macOS/Linux creator and joiner; TUN or SOCKS5; matching endpoints |
+| **Ghostlane** | olcRTC fork, direct proxy protocols | [Source](https://github.com/ghostlane-project/ghostlane) · [Releases](https://github.com/ghostlane-project/ghostlane/releases) | MIT app; Windows/macOS/Linux; matching engine/server versions |
+| **PWDTT** | WireGuard over VK TURN | [Source and releases](https://github.com/luminescq/PWDTT/releases) | GPL-3.0; Windows/Linux/macOS; compatible server, elevated network permissions |
+| **WINGS V DeX** | Xray, VK TURN | [Source and releases](https://github.com/WINGS-N/WINGSV_DeX/releases) | GPL-3.0; Windows/Linux; compatible TURN endpoint |
+| **v2whitelist (ПроБел)** | Xray | [Official releases](https://github.com/NullCoreDeveloper/v2whitelist/releases) | GPL-3.0; upstream now documents desktop Windows/Linux/macOS; verify OS build and usable profiles |
 | **Qeli desktop (beta)** | Dedicated Qeli protocol | [Upstream](https://github.com/litvinovtd/qeli) | **Experimental/pre-1.0**, Windows/macOS; full VPN, not an Xray GUI; see threat model |
 | **Veil desktop (experimental)** | MASQUE/WireGuard | [Upstream](https://github.com/alibakhtiari/Veil) | Early stage desktop GUI; check release signing and tested platforms |
 | **VPN Builder** | Personal VPN setup, profile switching, QR import | [Source](https://github.com/NikiTea/vpn-builder) · [Releases](https://github.com/NikiTea/vpn-builder/releases) | MIT app, Windows/macOS/Linux, Russian setup screens, unsigned macOS builds. Requires Cloudflare and Gcore accounts, provider permission and quotas |
@@ -52,6 +60,11 @@
 
 | Client | Engine / family | Official project or distribution | Status / limitations |
 | --- | --- | --- | --- |
+| **OpenFlux Android** | Web-service/document transports | [Official releases](https://github.com/OpenFluxTeam/OpenFluxAndroid/releases) | Android VPN or SOCKS5; matching exit; no Android TV claim |
+| **Whitelist Bypass** | WebRTC data/video | [Official APK releases](https://github.com/kulikov0/whitelist-bypass/releases) | MIT; matching creator; VpnService |
+| **olcOS** | WebRTC, direct Xray | [Upstream APK instructions](https://github.com/olcOS/olcos) | MIT; Android 8+ (64-bit); self-hosted exit; recheck current distribution |
+| **Ghostlane** | olcRTC fork, direct protocols | [Official APK releases](https://github.com/ghostlane-project/ghostlane/releases) | MIT; matching engine/server; not original archived olcRTC |
+| **AntiWhitelist** | WireGuard over VK/Telemost TURN | [Source and build documentation](https://github.com/YakovSava/anti-whitelist-rus) | MIT; Android 8+; Good TURN and WireGuard server; no verified APK release |
 | **v2whitelist** | Xray/V2Ray | [Upstream](https://github.com/NullCoreDeveloper/v2whitelist) | GPL-3.0; Android client for experimental mobile-network allowlist scenarios; no guaranteed ISP support |
 | **Qeli Android (beta)** | Dedicated Qeli protocol | [Upstream](https://github.com/litvinovtd/qeli) | Experimental; incompatible with VLESS/Reality subscription import |
 | **L×Box (LxBox)** | sing-box-lx | [Upstream](https://github.com/Leadaxe/LxBox) | GPL-3.0; Android-only; multi-protocol single VpnService, including XHTTP/AWG/WARP |
@@ -90,6 +103,11 @@
 
 | Client | Engine / family | Official project or distribution | Status / limitations |
 | --- | --- | --- | --- |
+| **OpenFlux iOS** | Web-service/document transports | [Official upstream](https://github.com/p1neappleXpress/OpenFlux) · [TestFlight](https://testflight.apple.com/join/BwnAcdus) | iOS beta, Network Extension; matching exit; no tvOS claim |
+| **Whitelist Bypass** | WebRTC data/video | [Official IPA releases](https://github.com/kulikov0/whitelist-bypass/releases) | MIT; unsigned proxy IPA (local SOCKS5) or VPN IPA (paid developer/team entitlements) |
+| **olcOS** | WebRTC, direct Xray | [Upstream IPA instructions](https://github.com/olcOS/olcos) | MIT; iOS/iPadOS 17+; free signing proxy-only, paid developer signing for VPN per upstream |
+| **Ghostlane** | olcRTC fork, direct protocols | [Source](https://github.com/ghostlane-project/ghostlane) · [TestFlight](https://testflight.apple.com/join/sU7aTHQv) | MIT; version-matched server; no tvOS claim |
+| **VK TURN proxy for iOS** | TURN-based tunnel | [Source](https://github.com/anton48/vk-turn-proxy-ios) · [TestFlight](https://testflight.apple.com/join/ANm6cmDv) · [IPA releases](https://github.com/anton48/vk-turn-proxy-ios/releases) | GPL-3.0; self-signed VPN needs paid developer entitlements; free signing unsupported |
 | **sing-box for Apple** | sing-box | [Upstream](https://github.com/SagerNet/sing-box-for-apple) | Official Apple client source; iOS/macOS/tvOS |
 | **INCY** | Xray | [Upstream](https://apps.apple.com/us/app/incy/id6756943388) | Closed; official App Store; Mac and Apple TV availability can be device/store-specific |
 | **v2RayTun** | Xray, AmneziaWG | [Upstream](https://github.com/LXST-CODE/v2RayTun) | Closed; separate iOS/macOS tracks; storefront-region restrictions |
@@ -114,6 +132,9 @@
 
 | Client | Engine / family | Official project or distribution | Status / limitations |
 | --- | --- | --- | --- |
+| **Whitelist Bypass CLI** | WebRTC SOCKS5 joiner | [Official releases](https://github.com/kulikov0/whitelist-bypass/releases) | MIT; Linux/FreeBSD; no VK CLI joiner per upstream |
+| **Ghostlane CLI** | olcRTC fork, direct protocols | [Official releases](https://github.com/ghostlane-project/ghostlane/releases) | Linux CLI and router packages; verify platform and matching engine |
+| **OpenFlux CLI** | Web-service transports | [Core source and releases](https://github.com/p1neappleXpress/OpenFlux/releases) | GPL-3.0 core; compatible exit required; proxy/TUN differs by platform |
 | **WayHop** | sing-box policy routing | [Upstream](https://github.com/awadak3davra/wayhop) | MIT; OpenWrt/Entware/Keenetic; pre-1.0, not a desktop VPN client |
 | **routeflux** | Xray | [Upstream](https://github.com/Alaxay8/routeflux) | MIT; OpenWrt native, profile selection, DNS and transparent proxy |
 | **singA** | sing-box-lx, TProxy | [Source and releases](https://github.com/infinjest/singA) | Source-available, license not confirmed; experimental OpenWrt arm64/Netis NX31-specific testing |
