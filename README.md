@@ -407,6 +407,7 @@ These projects are specific to Telegram transport. **Telegram MTProxy is not a g
 - **[ShellCrash](https://github.com/juewuy/ShellCrash)** [OSS] — Run sing-box or mihomo from a shell, often on routers.
 - **[Caspian-BYOC](https://github.com/Iman/caspian)** [OSS] [Self-hosted] — Wi-Fi hotspot gateway for Windows, macOS, Linux and Raspberry Pi that routes connected devices through user-supplied VPN and proxy configurations.
 - **[Tachyon](https://github.com/Dushnilin/tachyon)** [OSS] — OpenWrt sing-box / DPI-bypass / per-device routing management.
+- **[router-daemon](https://github.com/dushesmmm/router-daemon)** [OSS] — OpenWrt daemon for bypassing Russian ISP blocking (TSPU): automatic nfqws2 (Zapret2) strategy testing and switching, web UI, Telegram bot and optional per-site routing via a user-supplied VLESS REALITY server. Local DPI bypass provides no remote exit; tested only on Cudy WR3000S v1.
 - **[v2rayA](https://github.com/v2rayA/v2rayA)** — Web GUI with transparent proxy capabilities for supported hosts (also listed under Desktop clients).
 
 ## Routing rules and geodata
