@@ -182,7 +182,7 @@ Windows, macOS and Linux availability varies by release; verify the build for yo
 - **[Surge 5](https://apps.apple.com/us/app/surge-5/id1442620678)** [Closed] — Advanced Apple networking/proxy rules and debugging utility; check in-app licensing.
 - **[Quantumult X](https://apps.apple.com/us/app/quantumult-x/id1443988620)** [Closed] — Paid Apple proxy/rule engine with scripting and custom routing.
 - **[Egern](https://apps.apple.com/us/app/egern/id1616105820)** [Closed] — Apple proxy and network tools; check protocol requirements and pricing.
-- **[Happ](https://happ.info/)** [Closed] — Xray-powered client with App Store distribution and vendor-maintained downloads.
+- **[Happ iOS](https://github.com/Happ-proxy/happ-ios)** [Closed] — Official iOS repository with [App Store](https://apps.apple.com/us/app/happ-proxy-utility/id6504287215) and [TestFlight](https://testflight.apple.com/join/XMls6Ckd) links; GitHub listing is not proof of full source availability.
 - **[Streisand](https://apps.apple.com/us/app/streisand/id6450534064)** [Closed] — Apple-platform proxy client; app availability varies by region.
 - **[Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)** [Closed] — Paid Apple-platform network/proxy client.
 - **[Stash](https://stash.ws/ios)** [Closed] — Paid iOS/iPadOS/tvOS rule-based proxy client with routing, inspection and rewrites.
