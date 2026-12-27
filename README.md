@@ -715,6 +715,7 @@ Tools for transforming or editing configuration data; they are not VPN exits or 
 
 - **[Shadowrocket Configuration File](https://github.com/misha-tgshv/shadowrocket-configuration-file)** — Ready-to-use Shadowrocket configurations, routing rules, domain lists and modules tailored to users in Russia.
 - **[ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)** — Routing rules, scripts and policy assets for multiple proxy clients.
+- **[Maasea/sgmodule](https://github.com/Maasea/sgmodule)** — Surge module collection, included primarily for its [authenticated Aliyun DNS-over-HTTPS (DoH) JSON API integration](https://github.com/Maasea/sgmodule/blob/master/Alidns.sgmodule). Also includes YouTube Enhance (ad removal, picture-in-picture and background playback) and Bilibili Helper (ad removal and P2P blocking). Tested upstream with Surge; compatibility with other clients is not guaranteed. Not a standalone VPN or DNS tunnel.
 
 For data-only rule sets see [Routing rules and geodata](#routing-rules-and-geodata).
 
