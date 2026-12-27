@@ -10,9 +10,19 @@ Accepted: maintained VPN and proxy implementations, client GUIs, self-hosted man
 
 Not accepted: affiliate VPN rankings, referral campaigns, leaked subscriptions/credentials, unverified free node collections, suspicious binaries without an official upstream, crypto or gambling promotions, unrelated generic apps, and copies of other awesome lists without added verification.
 
+## Commercial promotion and project links
+
+Awesome VPN is a curated technical directory, not an advertising channel for VPN providers or other commercial services.
+
+- **Independent utility comes first.** A project must provide meaningful technical value beyond promoting a paid service. A provider's ownership, funding or sponsorship does not by itself disqualify an otherwise useful project.
+- **Link to the software, not the sales funnel.** Prefer the official public source repository (GitHub or an equivalent code host). Provider-developed tools submitted to the list must link directly to their public source repository, not to the provider's marketing site, lead-generation page or branded promotional tool.
+- **No commercial VPN listings or disguised advertising.** Do not submit VPN subscription sales pages, affiliate comparisons, referral links, sponsored rankings, SEO landing pages or lightweight utilities whose primary purpose is attracting customers to a commercial VPN service.
+- **Sponsorship belongs upstream.** Authors may acknowledge sponsors or promote their own commercial products in their project repository; Awesome VPN must not reproduce that advertising. Disclose relevant ownership or commercial affiliations in the pull request.
+- **Exceptions for useful technical resources.** Independently useful proprietary clients may be considered case by case, marked `[Closed]`, and linked to their official distribution channel. Official technical documentation, research and specialist communities may be linked directly even when not hosted on GitHub.
+
 ## Inclusion checklist
 
-- [ ] Link resolves to the **official upstream project, verified distribution, or original documentation**.
+- [ ] Link resolves to the **official source repository, verified distribution, or original documentation** and meets the commercial promotion policy above.
 - [ ] Explain what the tool actually does in **one factual sentence**; do not use marketing claims.
 - [ ] Pick the right category (a DPI bypass engine is not an anonymous VPN; a dashboard is not a server core).
 - [ ] Check upstream activity and latest release; mark abandoned/archived projects `[Legacy]`.
