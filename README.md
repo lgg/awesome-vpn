@@ -218,6 +218,7 @@ For video-call and document transports, see [Allowlist Bypass](#allowlist-bypass
 
 ### Android multi-core and general proxy clients
 
+- **[Carbon](https://github.com/sinamp00/Carbon)** [OSS] — Android VPN with multiple built-in connection options and custom Xray/sing-box profiles; some modes use third-party services, while local serverless/SNI and DNS modes do not change the public IP.
 - **[KEQDIS (keqdroid) for Android](https://github.com/Lemonochka/keqdroid)** [OSS] — Xray/mihomo client with subscriptions and Android APK releases, sharing a codebase with desktop builds.
 - **[Exclave](https://github.com/ExclaveNetwork/Exclave)** [OSS] — Android proxy client.
 - **[Karing](https://github.com/KaringX/karing)** [OSS] — Cross-platform routing/proxy utility.
