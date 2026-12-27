@@ -88,6 +88,7 @@
 | **NekoBox for Android** | sing-box family | [Upstream](https://github.com/MatsuriDayo/NekoBoxForAndroid) | Upstream slower-moving; check actual latest release |
 | **WINGS V** | Xray, WireGuard, AmneziaWG, VK TURN | [Upstream](https://github.com/WINGS-N/WINGSV) | GPL-3.0; many additional features are root-dependent |
 | **KEQDIS** | Xray, mihomo | [Official Android APK](https://github.com/Lemonochka/keqdroid/releases) | GPL-3.0; Android 7+ per upstream, QR subscriptions, per-app routing; no iOS release verified |
+| **Carbon** | Various (Xray, sing-box, WireGuard, MASQUE and other connection modes) | [Source](https://github.com/sinamp00/Carbon) · [v4.2.1 APKs](https://github.com/sinamp00/Carbon/releases/tag/v4.2.1) | AGPL-3.0; Android 7+ per upstream; some built-in modes rely on external services; serverless/SNI/DNS modes do not change the public IP |
 | **TiredVPN Android** | Dedicated TiredVPN protocol | [Source and APK releases](https://github.com/tiredvpn/tiredvpn-android/releases) | AGPL-3.0; **experimental** dedicated client/server ecosystem; no independent security evaluation verified |
 | **NoDPI4Android** | Local DPI workaround | [Source and APK releases](https://github.com/GVCoder09/NoDPI4Android/releases) | GPL-3.0; last observed APK v2.0-beta; **not a generic proxy subscription/VPN exit** |
 | **Clash Meta for Android** | mihomo | [Upstream](https://github.com/MetaCubeX/ClashMetaForAndroid) | OSS; Clash config family |
