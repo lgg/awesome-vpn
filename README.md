@@ -400,6 +400,7 @@ These projects are specific to Telegram transport. **Telegram MTProxy is not a g
 - **[Re:Sputnik](https://github.com/1andrevich/re-sputnik)** [OSS] — Desktop wizard for deploying and managing a personal VPN router.
 - **[XKeen Panel](https://github.com/Dearonski/xkeen-panel)** — Web UI for XKeen/Xray on Keenetic routers.
 - **[ShellCrash](https://github.com/juewuy/ShellCrash)** [OSS] — Run sing-box or mihomo from a shell, often on routers.
+- **[Caspian-BYOC](https://github.com/Iman/caspian)** [OSS] [Self-hosted] - Wi-Fi hotspot gateway for Windows, macOS, Linux and Raspberry Pi that sends the traffic of connected devices through a proxy config you supply; it includes no server or subscription.
 - **[Tachyon](https://github.com/Dushnilin/tachyon)** [OSS] — OpenWrt sing-box / DPI-bypass / per-device routing management.
 - **[v2rayA](https://github.com/v2rayA/v2rayA)** — Web GUI with transparent proxy capabilities for supported hosts (also listed under Desktop clients).
 

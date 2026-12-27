@@ -122,6 +122,7 @@
 | **PassWall2** | Proxy cores configurable | [Upstream](https://github.com/Openwrt-Passwall/openwrt-passwall2) | GPL-3.0; different deployment path from PassWall |
 | **HomeProxy** | sing-box | [Upstream](https://github.com/immortalwrt/homeproxy) | ImmortalWrt ARM64/AMD64 context per upstream |
 | **ShellCrash** | sing-box, mihomo | [Upstream](https://github.com/juewuy/ShellCrash) | Router/headless shell tool |
+| **Caspian-BYOC** | Xray, plus separate engines for other protocols | [Source and releases](https://github.com/Iman/caspian) | AGPL-3.0; Windows/macOS/Linux/Raspberry Pi hotspot gateway; needs administrator rights and a Wi-Fi adapter that can host a hotspot; only devices on the hotspot use the proxy; [connection methods](https://github.com/Iman/caspian#connection-methods) |
 | **fancyss** | V2Ray/Xray | [Upstream](https://github.com/hq450/fancyss) | ASUS/Merlin firmware-specific |
 | **luci-app-xray** | Xray | [Upstream](https://github.com/yichya/luci-app-xray) | MPL-2.0; OpenWrt LuCI integration |
 | **clash-for-linux** | mihomo | [Upstream](https://github.com/wnlen/clash-for-linux) | MIT; command-line Linux |
