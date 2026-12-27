@@ -74,7 +74,6 @@ This list covers **VPNs, application proxies, local DPI circumvention, encrypted
 - **[TiredVPN](https://github.com/tiredvpn/tiredvpn)** [OSS] [Experimental] — Separate Go client/server VPN using adaptive transport selection; cross-ISP robustness and protocol security claims are not independently tested here.
 - **[Qeli](https://github.com/litvinovtd/qeli)** [Experimental] — Self-hosted TUN VPN with Rust core and Android/Windows/macOS clients; hybrid cryptography and obfuscation are **not independently vetted here**. Pre-1.0 protocol.
 - **[Veil](https://github.com/alibakhtiari/Veil)** [Experimental] — MASQUE/WireGuard-oriented tunneling client with desktop and Android applications; confirm release maturity before use.
-- **[Mullvad VPN app](https://github.com/mullvad/mullvadvpn-app)** [OSS] — Provider-specific multi-platform VPN application; **not** a generic bring-your-own-Xray client.
 - **[SoftEther VPN](https://github.com/SoftEtherVPN/SoftEtherVPN)** [OSS] — Multiprotocol VPN server and client suite.
 
 
