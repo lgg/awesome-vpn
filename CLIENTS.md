@@ -166,6 +166,7 @@
 | **Surfing** | mihomo | [Upstream](https://github.com/GitMetaio/Surfing) | GPL-3.0; root-only Magisk/KernelSU module |
 | **box4magisk** | Xray, V2Ray, sing-box, mihomo | [Upstream](https://github.com/CHIZI-0618/box4magisk) | GPL-3.0; root-only Android transparent proxy |
 | **ClashBox** | mihomo | [Upstream](https://github.com/xiaobaigroup/ClashBox) | Native HarmonyOS NEXT ArkTS client; not Android APK |
+| **[FlClash for HarmonyOS](https://github.com/se-planet/FlClash-HarmonyOS)** | Concord | [GitHub releases](https://github.com/se-planet/FlClash-HarmonyOS/releases) | GPL-3.0; HarmonyOS 7 ARM64, unsigned HAP requires local developer signing |
 | **Hey** | Network tunnel / protocol debug | [Upstream](https://github.com/popsiclelmlm/Hey) | GPL-3.0; native HarmonyOS NEXT, separate from Android APKs |
 
 ## Downloads, updates and trust

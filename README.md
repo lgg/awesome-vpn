@@ -278,6 +278,7 @@ For TURN, video-call and document tunnels and their separate distribution/signin
 
 
 - **[ClashBox](https://github.com/xiaobaigroup/ClashBox)** [OSS] — Native HarmonyOS NEXT mihomo-based GUI; check signing and HarmonyOS version requirements. It is **not** merely an Android APK.
+- **[FlClash for HarmonyOS](https://github.com/se-planet/FlClash-HarmonyOS)** [OSS] — Independent Concord-based port for HarmonyOS 7 ARM64 with per-app routing and subscription change previews.
 - **[Hey](https://github.com/popsiclelmlm/Hey)** [OSS] — Native HarmonyOS NEXT network tunneling and protocol-debugging client.
 
 ## VPNs and private mesh networks
