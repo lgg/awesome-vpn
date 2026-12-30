@@ -141,6 +141,7 @@ For OpenFlux, Ghostlane, PWDTT and other service-carried tunnels, see [Allowlist
 - **[V2RayXS](https://github.com/tzmax/V2RayXS)** [OSS] — macOS GUI for Xray-core.
 - **[Invisible Man XRay](https://github.com/InvisibleManVPN/InvisibleMan-XRayClient)** [OSS] — Windows WPF Xray GUI; last significant activity older, verify releases.
 - **[Happ Desktop](https://github.com/Happ-proxy/happ-desktop)** [Closed] — Official Windows/macOS/Linux release repository for the Xray-powered Happ utility.
+- **[xrayGOUI](https://github.com/pahaone/xrayGOUI)** [OSS] — Windows/Linux GUI for Xray-core (VLESS/REALITY, VMess, Trojan, Shadowsocks, Hysteria2) with AmneziaWG 3.1 support, a local web UI and rule-based routing; system proxy only, no TUN.
 
 ### Desktop sing-box clients
 
