@@ -571,6 +571,7 @@ Device-wide forwarding on gateways differs from a rootless client app. For local
 
 - **[Re:Sputnik](https://github.com/1andrevich/re-sputnik)** [OSS] — Desktop wizard for deploying and managing a personal VPN router.
 - **[Caspian-BYOC](https://github.com/Iman/caspian)** [OSS] [Self-hosted] — Wi-Fi hotspot gateway for Windows, macOS, Linux and Raspberry Pi that routes connected devices through user-supplied VPN and proxy configurations.
+- **[Tether](https://github.com/viktor-svirsky/tether)** [OSS] — iOS 26+ hotspot gateway providing WireGuard and HTTP/SOCKS5 proxy access for connected devices via the iPhone's connection (sideloaded; not a public VPN exit).
 
 ## Server panels and dashboards
 
