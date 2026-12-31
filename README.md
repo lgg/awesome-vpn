@@ -206,7 +206,7 @@ For video-call and document transports, see [Allowlist Bypass](#allowlist-bypass
 - **[sing-box for Android (SFA)](https://github.com/SagerNet/sing-box-for-android)** [OSS] — Android GUI for sing-box.
 - **[NekoBox for Android](https://github.com/MatsuriDayo/NekoBoxForAndroid)** [OSS] — Advanced sing-box-based Android client; check release recency.
 - **[Waarp for Android](https://github.com/INNVoices/waarp)** [OSS] [Preview] — Android 10+ client with sing-box-lx-based libbox and per-app/domain routes; debug-signed APKs, optional untrusted public nodes. Prefer personal profiles.
-- **[Workbench VPN](https://github.com/DavidVoitenko/proxy-workbench/tree/main/native/android-vpn)** [OSS] [Experimental] — Android 10+ mihomo-based client, also for Android TV: finds public servers itself, tests them on the device and switches when one goes silent; also takes your own servers, share links and subscriptions. Public nodes are run by third parties.
+- **[Workbench VPN](https://github.com/DavidVoitenko/proxy-workbench/tree/main/native/android-vpn)** [OSS] [Experimental] — Android 10+ mihomo-based client, also for Android TV: finds public servers itself, tests them on the device and switches when one goes silent; also takes your own servers, share links and subscriptions. Third-party public nodes require explicit opt-in, with in-app risk warnings; operator authorization is not verified.
 - **[Hiddify](https://github.com/hiddify/hiddify-app)** [OSS] — Cross-platform client with sing-box-related protocols and subscriptions.
 - **[husi for Android](https://github.com/xchacha20-poly1305/husi)** — Advanced proxy client with sing-box-based tooling; check OS and ABI requirements.
 
