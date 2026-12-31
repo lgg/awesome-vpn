@@ -57,7 +57,7 @@
 | **Invisible Man XRay** | Xray | [Upstream](https://github.com/InvisibleManVPN/InvisibleMan-XRayClient) | MIT; Windows/WPF, slower release cycle |
 | **Shadowsocks Windows** | Shadowsocks | [Upstream](https://github.com/shadowsocks/shadowsocks-windows) | Legacy Windows C# app; historical reference |
 | **Nova VPN** | OpenVPN | [Upstream](https://github.com/saltbox-studio/nova-vpn) | GPL-2.0; Windows single-file C# app; connects to free public VPN Gate and VPNBook servers; needs OpenVPN installed |
-| **xrayGOUI** | Xray, AmneziaWG | [Upstream](https://github.com/pahaone/xrayGOUI) · [Releases](https://github.com/pahaone/xrayGOUI/releases) | Apache-2.0; Windows/Linux x64 portable ZIP; local web UI; system proxy only, no TUN |
+| **xrayGOUI** | Xray, AmneziaWG | [Upstream](https://github.com/pahaone/xrayGOUI) · [Releases](https://github.com/pahaone/xrayGOUI/releases) | Apache-2.0; Windows/Linux x64 portable ZIP; local web UI; local proxy mode, system proxy integration on Windows only, no system-wide TUN |
 
 ## Android and Android TV
 

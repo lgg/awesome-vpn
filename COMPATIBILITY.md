@@ -66,7 +66,7 @@ This document is a **high-level discovery index**, not an automated interoperabi
 | [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) | Apple platforms per store | Multi-protocol proxy | Proprietary/paid | Exact protocol support depends on version |
 | [SwByeDPI](https://github.com/mIwr/SwByeDPI) | iOS | Local ByeDPI wrapper | Open source | Not a remote VPN service |
 | [MuseDPI](https://github.com/zondaxxx/MuseDPI) | iOS, Android | Local DPI bypass | Open source | Not an anonymous VPN exit |
-| [xrayGOUI](https://github.com/pahaone/xrayGOUI) | Windows, Linux (x64) | Xray; AmneziaWG via amneziawg-go | Apache-2.0; portable ZIP releases | **System proxy only, no TUN**; WireGuard profiles work as AmneziaWG only; TUIC not supported; no QR import |
+| [xrayGOUI](https://github.com/pahaone/xrayGOUI) | Windows, Linux (x64) | Xray; AmneziaWG via amneziawg-go | Apache-2.0; portable ZIP releases | **Local proxy mode; system proxy integration on Windows only; no system-wide TUN**; WireGuard profiles work as AmneziaWG only; TUIC not supported; no QR import |
 
 ## Server management
 
