@@ -72,13 +72,17 @@ Document the precise version and feature tested. In particular, do not mark all 
 
 ## Local checks
 
-Run:
+Run from the repository root:
 
 ```sh
-python scripts/validate_catalog.py
+python3 scripts/validate_catalog.py
+python3 -m unittest discover -s tests -p 'test_*.py' -v
+uvx --from git+https://github.com/Aws-Abdulsattar/Linkguard.git@186aacc69d4b56a110a4d4bb262f95f561b9e559 linkguard --internal-only --fail-on-empty .
 ```
 
-The script validates Markdown structure, local links, duplicate identical section entries and the basic format of GitHub links. It intentionally does not perform high-volume live HTTP checks; GitHub rate limits, Telegram membership links and geo-blocked forums can cause misleading failures.
+Linkguard validates repository-local Markdown links and heading anchors. The catalog validator checks required documents, primary entries, duplicate projects within a topic, and client and compatibility matrix schemas. Intentional cross-topic listings are reported as warnings.
+
+CI uses the same pinned Linkguard version and runs these checks offline for links within the repository. External destinations still require manual review; high-volume HTTP checks are intentionally excluded because rate limits, membership links and geo-blocked sites can cause misleading failures.
 
 ## PRs
 
