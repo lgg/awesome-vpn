@@ -78,12 +78,19 @@ Run from the repository root:
 python3 scripts/validate_catalog.py
 python3 -m unittest discover -s tests -p 'test_*.py' -v
 uvx --from git+https://github.com/Aws-Abdulsattar/Linkguard.git@186aacc69d4b56a110a4d4bb262f95f561b9e559 linkguard --internal-only --fail-on-empty .
+python3 scripts/lint_awesome.py
 ```
 
 Linkguard validates repository-local Markdown links and heading anchors. The catalog validator checks required documents, primary entries, duplicate projects within a topic, and client and compatibility matrix schemas. Intentional cross-topic listings are reported as warnings.
 
-CI uses the same pinned Linkguard version and runs these checks offline for links within the repository. External destinations still require manual review; high-volume HTTP checks are intentionally excluded because rate limits, membership links and geo-blocked sites can cause misleading failures.
+CI uses the same pinned Linkguard version and runs these checks offline for links within the repository. External destinations still require manual review; high-volume HTTP checks are intentionally excluded from PR and push validation.
 
 ## PRs
 
 Small, focused PRs with reliable links are welcome. For a larger contribution, group changes by topic and mention how links and compatibility details were verified. Do not submit auto-generated link dumps without review.
+
+## Awesome-list formatting and external-link audit
+
+Run `python3 scripts/lint_awesome.py` (Node.js 24 and npm are required) to use awesome-lint 2.3.0 on a temporary formatting-compatible copy of the README. Grouped Contents and repeated cross-topic links are intentional. `validate_catalog.py` checks duplicates within a topic and matrix schemas. Auxiliary reference sections do not follow the core entry format. The original README and its links are not rewritten; the catalog validator and Linkguard still inspect the real files. Repository metadata is reviewed separately from offline content checks.
+
+A separate weekly or manually triggered Linkguard audit checks external URLs and permanent redirects. This audit is not a PR or push merge gate: rate limits, geography, access restrictions, and temporary network failures require manual review before changing catalog entries. CI does not automatically rewrite links. Run it from GitHub Actions using this repository's catalog workflow.
