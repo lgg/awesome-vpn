@@ -236,6 +236,8 @@ For video-call and document transports, see [Allowlist Bypass](#allowlist-bypass
 - **[Outline Client](https://github.com/OutlineFoundation/outline-apps)** [OSS] — Outline client/manager ecosystem.
 - **[Nova VPN for Android](https://github.com/saltbox-studio/nova-vpn)** [OSS] — Android OpenVPN client based on ics-openvpn, with public VPN Gate and VPNBook server selection and latency testing; test-signed APK releases on GitHub.
 
+- **[WallWeb VPN](https://github.com/feri437/WallWeb)** [OSS] — Free open-source AGPL-3.0 VPN client for Android and Windows.
+
 ### Android DNS firewall and local DPI tools
 
 - **[Rethink DNS + Firewall](https://github.com/celzero/rethink-app)** [OSS] — Android firewall, encrypted DNS, connection tracking and WireGuard upstream routing; not a generic Xray subscription client.
